@@ -1,19 +1,19 @@
 {
   "id": "prompting-imagem-v62",
-  "titulo": "Prompting de Imagem v6.2 â€” Pense como Diretor de Fotografia",
-  "titulo_html": "DÃª intenÃ§Ã£o Ã s suas <em>imagens</em>",
+  "titulo": "Prompting de Imagem v6.2 ê¢â¬â Pense como Diretor de Fotografia",
+  "titulo_html": "DêÂª intenêÂ§êÂ£o êÂ s suas <em>imagens</em>",
   "curso_curto": "Prompting v6.2",
-  "kicker": "Prompting de Imagem v6.2 Â· 7 mÃ³dulos Â· 21 aulas",
-  "lead": "Escolha enquadramento, luz e composiÃ§Ã£o. Prepare trÃªs imagens de produto com decisÃµes que vocÃª consegue explicar e revisar.",
+  "kicker": "Prompting de Imagem v6.2 êÂ· 7 mêÂ³dulos êÂ· 21 aulas",
+  "lead": "Escolha enquadramento, luz e composiêÂ§êÂ£o. Prepare trêÂªs imagens de produto com decisêÂµes que vocêÂª consegue explicar e revisar.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "ArtesÃ£ e lojista organizam uma caneca de cerÃ¢mica, fundo e luz para uma imagem de produto.",
-  "rodape": "Prompting de Imagem v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "ArtesêÂ£ e lojista organizam uma caneca de cerêÂ¢mica, fundo e luz para uma imagem de produto.",
+  "rodape": "Prompting de Imagem v6.2 êÂ· ARCKHê AI PRO êÂ· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "MÃ³dulo 1 Â· Escolha sua ferramenta e prepare o projeto",
-      "resumo": "Ao terminar, vocÃª terÃ¡ um briefing, uma pasta de referÃªncias e um teste comparÃ¡vel entre ferramentas.",
+      "titulo": "MêÂ³dulo 1 êÂ· Escolha sua ferramenta e prepare o projeto",
+      "resumo": "Ao terminar, vocêÂª terêÂ¡ um briefing, uma pasta de referêÂªncias e um teste comparêÂ¡vel entre ferramentas.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 2 Â· A fÃ³rmula do prompt",
-      "resumo": "VocÃª vai escrever um pedido em camadas e relacionar cada trecho a uma diferenÃ§a visÃ­vel.",
+      "titulo": "MêÂ³dulo 2 êÂ· A fêÂ³rmula do prompt",
+      "resumo": "VocêÂª vai escrever um pedido em camadas e relacionar cada trecho a uma diferenêÂ§a visêÂ­vel.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 3 Â· Controles e testes dentro das ferramentas",
-      "resumo": "VocÃª vai separar formato, referÃªncia e variaÃ§Ã£o, registrando um teste sem confundir as causas.",
+      "titulo": "MêÂ³dulo 3 êÂ· Controles e testes dentro das ferramentas",
+      "resumo": "VocêÂª vai separar formato, referêÂªncia e variaêÂ§êÂ£o, registrando um teste sem confundir as causas.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 4 Â· Personagem e campanha consistentes",
-      "resumo": "VocÃª vai definir invariantes e montar uma sequÃªncia de seis cenas sem depender de sorte.",
+      "titulo": "MêÂ³dulo 4 êÂ· Personagem e campanha consistentes",
+      "resumo": "VocêÂª vai definir invariantes e montar uma sequêÂªncia de seis cenas sem depender de sorte.",
       "aulas": [
         10,
         11,
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 5 Â· Edite sem perder o que jÃ¡ funciona",
-      "resumo": "VocÃª vai escolher entre ajuste global, ediÃ§Ã£o local, expansÃ£o e montagem final.",
+      "titulo": "MêÂ³dulo 5 êÂ· Edite sem perder o que jêÂ¡ funciona",
+      "resumo": "VocêÂª vai escolher entre ajuste global, ediêÂ§êÂ£o local, expansêÂ£o e montagem final.",
       "aulas": [
         13,
         14,
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 6 Â· Upscale, restauraÃ§Ã£o e entrega",
-      "resumo": "VocÃª vai decidir quando ampliar e distinguir nitidez aparente de informaÃ§Ã£o confiÃ¡vel.",
+      "titulo": "MêÂ³dulo 6 êÂ· Upscale, restauraêÂ§êÂ£o e entrega",
+      "resumo": "VocêÂª vai decidir quando ampliar e distinguir nitidez aparente de informaêÂ§êÂ£o confiêÂ¡vel.",
       "aulas": [
         16,
         17,
@@ -66,8 +66,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 7 Â· Projeto final: da intenÃ§Ã£o ao portfÃ³lio",
-      "resumo": "VocÃª vai entregar trÃªs imagens coerentes, uma ediÃ§Ã£o documentada e uma receita reutilizÃ¡vel.",
+      "titulo": "MêÂ³dulo 7 êÂ· Projeto final: da intenêÂ§êÂ£o ao portfêÂ³lio",
+      "resumo": "VocêÂª vai entregar trêÂªs imagens coerentes, uma ediêÂ§êÂ£o documentada e uma receita reutilizêÂ¡vel.",
       "aulas": [
         19,
         20,

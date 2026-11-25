@@ -2,34 +2,34 @@
   {
     "titulo": "Decida o trabalho antes de pedir a imagem",
     "entrega": "escrever cinco linhas que orientam uma imagem de produto",
-    "dor": "VocÃª pede uma imagem bonita e recebe algo que nÃ£o serve para a loja. Falta dizer qual trabalho essa imagem precisa cumprir.",
+    "dor": "VocêÂª pede uma imagem bonita e recebe algo que nêÂ£o serve para a loja. Falta dizer qual trabalho essa imagem precisa cumprir.",
     "resumo": [
       "A ferramenta precisa gerar e permitir salvar a imagem.",
-      "Produto, pÃºblico, uso, intenÃ§Ã£o e limites orientam o pedido.",
+      "Produto, pêÂºblico, uso, intenêÂ§êÂ£o e limites orientam o pedido.",
       "Uma foto bonita ainda precisa mostrar o produto correto."
     ],
-    "antes": "FaÃ§a uma imagem incrÃ­vel de uma caneca.",
-    "depois": "Mostre uma caneca terracota com uma alÃ§a inteira. PÃºblico: compradores de cerÃ¢mica. Uso: catÃ¡logo quadrado. IntenÃ§Ã£o: clareza. Fundo creme, sem texto.",
-    "ex1": "Joana, artesÃ£, precisa mostrar a alÃ§a da caneca. Ela confere se a ferramenta permite gerar e salvar uma imagem antes de comeÃ§ar.",
-    "ex2": "Mauro, lojista, prepara um catÃ¡logo. Ele pede fundo simples e produto inteiro para facilitar a escolha de quem compra.",
-    "confira": "Agora confira as cinco linhas do pedido. Quando gerar a imagem, compare o resultado com elas. Uma alÃ§a cortada reprova uma peÃ§a que deveria mostrÃ¡-la inteira.",
+    "antes": "FaêÂ§a uma imagem incrêÂ­vel de uma caneca.",
+    "depois": "Mostre uma caneca terracota com uma alêÂ§a inteira. PêÂºblico: compradores de cerêÂ¢mica. Uso: catêÂ¡logo quadrado. IntenêÂ§êÂ£o: clareza. Fundo creme, sem texto.",
+    "ex1": "Joana, artesêÂ£, precisa mostrar a alêÂ§a da caneca. Ela confere se a ferramenta permite gerar e salvar uma imagem antes de comeêÂ§ar.",
+    "ex2": "Mauro, lojista, prepara um catêÂ¡logo. Ele pede fundo simples e produto inteiro para facilitar a escolha de quem compra.",
+    "confira": "Agora confira as cinco linhas do pedido. Quando gerar a imagem, compare o resultado com elas. Uma alêÂ§a cortada reprova uma peêÂ§a que deveria mostrêÂ¡-la inteira.",
     "campos": [
-      "Produto: caneca terracota com uma alÃ§a",
-      "PÃºblico: compradores de cerÃ¢mica",
-      "Uso: catÃ¡logo quadrado",
-      "IntenÃ§Ã£o: mostrar a forma com clareza",
-      "ObrigatÃ³rio: contorno inteiro, fundo creme e uma alÃ§a"
+      "Produto: caneca terracota com uma alêÂ§a",
+      "PêÂºblico: compradores de cerêÂ¢mica",
+      "Uso: catêÂ¡logo quadrado",
+      "IntenêÂ§êÂ£o: mostrar a forma com clareza",
+      "ObrigatêÂ³rio: contorno inteiro, fundo creme e uma alêÂ§a"
     ],
     "tarefa": "Preencha a encomenda de uma imagem",
     "passos": [
       "Abra as Notas do celular ou pegue papel. Escolha um objeto da sua mesa.",
-      "Escreva produto, pÃºblico, uso, intenÃ§Ã£o e trÃªs caracterÃ­sticas obrigatÃ³rias. Para uma loja: uma caneca inteira, fundo creme e formato quadrado.",
-      "Leia as cinco linhas. Marque qualquer palavra vaga e troque por algo que dÃ¡ para observar."
+      "Escreva produto, pêÂºblico, uso, intenêÂ§êÂ£o e trêÂªs caracterêÂ­sticas obrigatêÂ³rias. Para uma loja: uma caneca inteira, fundo creme e formato quadrado.",
+      "Leia as cinco linhas. Marque qualquer palavra vaga e troque por algo que dêÂ¡ para observar."
     ],
-    "pronto": "as cinco linhas descrevem uma imagem que vocÃª consegue conferir",
-    "molde": "Produto: <objeto>\nPÃºblico: <quem vai olhar>\nUso e formato: <onde aparece>\nIntenÃ§Ã£o: <o que precisa ficar claro>\nObrigatÃ³rio: <trÃªs caracterÃ­sticas>",
-    "calma": "NÃ£o precisa conhecer nomes de cÃ¢mera. Comece pelo objeto e diga o que nÃ£o pode desaparecer.",
-    "q": "O catÃ¡logo precisa mostrar a alÃ§a, mas a imagem a cortou. O que fazer?",
+    "pronto": "as cinco linhas descrevem uma imagem que vocêÂª consegue conferir",
+    "molde": "Produto: <objeto>\nPêÂºblico: <quem vai olhar>\nUso e formato: <onde aparece>\nIntenêÂ§êÂ£o: <o que precisa ficar claro>\nObrigatêÂ³rio: <trêÂªs caracterêÂ­sticas>",
+    "calma": "NêÂ£o precisa conhecer nomes de cêÂ¢mera. Comece pelo objeto e diga o que nêÂ£o pode desaparecer.",
+    "q": "O catêÂ¡logo precisa mostrar a alêÂ§a, mas a imagem a cortou. O que fazer?",
     "opcoes": [
       "Aprovar pelas cores",
       "Corrigir o enquadramento",
@@ -38,154 +38,154 @@
     "correta": 1,
     "cartoes": [
       [
-        "Uma foto encanta vocÃª, mas esconde a parte que o comprador precisa ver. Qual decisÃ£o tomar?",
-        "Revisar a imagem pelo uso previsto. Beleza nÃ£o substitui a informaÃ§Ã£o do produto."
+        "Uma foto encanta vocêÂª, mas esconde a parte que o comprador precisa ver. Qual decisêÂ£o tomar?",
+        "Revisar a imagem pelo uso previsto. Beleza nêÂ£o substitui a informaêÂ§êÂ£o do produto."
       ],
       [
-        "Que informaÃ§Ã£o vocÃª dÃ¡ antes de escolher a aparÃªncia de uma peÃ§a?",
-        "Onde a imagem serÃ¡ usada e o que precisa mostrar. Isso orienta as escolhas visuais."
+        "Que informaêÂ§êÂ£o vocêÂª dêÂ¡ antes de escolher a aparêÂªncia de uma peêÂ§a?",
+        "Onde a imagem serêÂ¡ usada e o que precisa mostrar. Isso orienta as escolhas visuais."
       ],
       [
-        "Uma ferramenta mostra vÃ¡rios nomes de modelos. Qual deles vocÃª registra?",
-        "O nome e a versÃ£o realmente selecionados para aquela geraÃ§Ã£o."
+        "Uma ferramenta mostra vêÂ¡rios nomes de modelos. Qual deles vocêÂª registra?",
+        "O nome e a versêÂ£o realmente selecionados para aquela geraêÂ§êÂ£o."
       ]
     ],
-    "observacao": "A caneca Ã© o assunto; o papel claro Ã© o fundo; a placa branca devolve luz. SÃ£o decisÃµes separadas."
+    "observacao": "A caneca êÂ© o assunto; o papel claro êÂ© o fundo; a placa branca devolve luz. SêÂ£o decisêÂµes separadas."
   },
   {
-    "titulo": "DÃª uma funÃ§Ã£o a cada referÃªncia",
-    "entrega": "selecionar referÃªncias e comparar uma geraÃ§Ã£o por critÃ©rios",
-    "dor": "Uma pilha de fotos pode confundir a direÃ§Ã£o da imagem. Separar o papel de cada referÃªncia torna a avaliaÃ§Ã£o mais clara.",
+    "titulo": "DêÂª uma funêÂ§êÂ£o a cada referêÂªncia",
+    "entrega": "selecionar referêÂªncias e comparar uma geraêÂ§êÂ£o por critêÂ©rios",
+    "dor": "Uma pilha de fotos pode confundir a direêÂ§êÂ£o da imagem. Separar o papel de cada referêÂªncia torna a avaliaêÂ§êÂ£o mais clara.",
     "resumo": [
       "Uma foto pode orientar a forma do produto.",
-      "Outra referÃªncia pode orientar sÃ³ a luz.",
-      "Compare resultados usando os mesmos critÃ©rios."
+      "Outra referêÂªncia pode orientar sêÂ³ a luz.",
+      "Compare resultados usando os mesmos critêÂ©rios."
     ],
     "antes": "Use todas estas fotos e misture os estilos.",
-    "depois": "ReferÃªncia A: preserve a forma da caneca. ReferÃªncia B: use apenas a luz suave. Ignore objetos e cores da referÃªncia B.",
-    "ex1": "Joana separa uma foto da alÃ§a e uma foto de luz suave. Ela escreve o papel de cada uma para evitar uma caneca misturada.",
-    "ex2": "Mauro avalia duas tentativas pelo contorno, pela luz e pelo espaÃ§o livre. A escolha deixa de depender sÃ³ da primeira impressÃ£o.",
-    "confira": "A encomenda deste exercÃ­cio Ã© uma caneca com alÃ§a inteira, luz suave e Ã¡rea livre acima. Compare a imagem com esses trÃªs requisitos. Uma referÃªncia de luz nÃ£o deve trocar o produto.",
+    "depois": "ReferêÂªncia A: preserve a forma da caneca. ReferêÂªncia B: use apenas a luz suave. Ignore objetos e cores da referêÂªncia B.",
+    "ex1": "Joana separa uma foto da alêÂ§a e uma foto de luz suave. Ela escreve o papel de cada uma para evitar uma caneca misturada.",
+    "ex2": "Mauro avalia duas tentativas pelo contorno, pela luz e pelo espaêÂ§o livre. A escolha deixa de depender sêÂ³ da primeira impressêÂ£o.",
+    "confira": "A encomenda deste exercêÂ­cio êÂ© uma caneca com alêÂ§a inteira, luz suave e êÂ¡rea livre acima. Compare a imagem com esses trêÂªs requisitos. Uma referêÂªncia de luz nêÂ£o deve trocar o produto.",
     "campos": [
-      "ReferÃªncia A â†’ forma da caneca",
-      "ReferÃªncia B â†’ luz suave",
-      "Teste â†’ mesma encomenda e mesmos critÃ©rios"
+      "ReferêÂªncia A ê¢â â forma da caneca",
+      "ReferêÂªncia B ê¢â â luz suave",
+      "Teste ê¢â â mesma encomenda e mesmos critêÂ©rios"
     ],
-    "tarefa": "Monte uma ficha de duas referÃªncias",
+    "tarefa": "Monte uma ficha de duas referêÂªncias",
     "passos": [
-      "Escolha duas fotos prÃ³prias ou autorizadas. Sem fotos, descreva duas imagens que vocÃª poderia produzir.",
+      "Escolha duas fotos prêÂ³prias ou autorizadas. Sem fotos, descreva duas imagens que vocêÂª poderia produzir.",
       "Nas Notas ou no papel, escreva o que aproveitar e o que ignorar em cada foto.",
-      "Avalie a caneca da ilustraÃ§Ã£o ou uma imagem sua: a alÃ§a estÃ¡ inteira, a luz Ã© suave e hÃ¡ Ã¡rea livre acima? Marque atende ou precisa revisar para cada requisito e justifique uma decisÃ£o."
+      "Avalie a caneca da ilustraêÂ§êÂ£o ou uma imagem sua: a alêÂ§a estêÂ¡ inteira, a luz êÂ© suave e hêÂ¡ êÂ¡rea livre acima? Marque atende ou precisa revisar para cada requisito e justifique uma decisêÂ£o."
     ],
-    "pronto": "cada referÃªncia tem uma funÃ§Ã£o e uma imagem foi avaliada pelos trÃªs critÃ©rios",
-    "molde": "ReferÃªncia A: aproveitar <caracterÃ­stica>; ignorar <restante>.\nReferÃªncia B: aproveitar <caracterÃ­stica>; ignorar <restante>.\nImagem observada: <qual>.\nForma: <atende ou revisar + motivo>.\nLuz: <atende ou revisar + motivo>.\nEspaÃ§o livre: <atende ou revisar + motivo>.",
-    "calma": "Se as duas referÃªncias disputam a forma do produto, retire uma. Duas instruÃ§Ãµes claras ajudam mais que dez fotos sem funÃ§Ã£o.",
-    "q": "A foto de luz trouxe uma alÃ§a diferente. Qual ajuste ajuda?",
+    "pronto": "cada referêÂªncia tem uma funêÂ§êÂ£o e uma imagem foi avaliada pelos trêÂªs critêÂ©rios",
+    "molde": "ReferêÂªncia A: aproveitar <caracterêÂ­stica>; ignorar <restante>.\nReferêÂªncia B: aproveitar <caracterêÂ­stica>; ignorar <restante>.\nImagem observada: <qual>.\nForma: <atende ou revisar + motivo>.\nLuz: <atende ou revisar + motivo>.\nEspaêÂ§o livre: <atende ou revisar + motivo>.",
+    "calma": "Se as duas referêÂªncias disputam a forma do produto, retire uma. Duas instruêÂ§êÂµes claras ajudam mais que dez fotos sem funêÂ§êÂ£o.",
+    "q": "A foto de luz trouxe uma alêÂ§a diferente. Qual ajuste ajuda?",
     "opcoes": [
-      "Definir o papel da referÃªncia",
-      "Enviar mais fotos aleatÃ³rias",
+      "Definir o papel da referêÂªncia",
+      "Enviar mais fotos aleatêÂ³rias",
       "Mudar todas as cores"
     ],
     "correta": 0,
     "cartoes": [
       [
-        "Duas referÃªncias mostram produtos diferentes. Como evitar uma mistura?",
-        "Declare qual define o produto e qual orienta apenas luz ou composiÃ§Ã£o."
+        "Duas referêÂªncias mostram produtos diferentes. Como evitar uma mistura?",
+        "Declare qual define o produto e qual orienta apenas luz ou composiêÂ§êÂ£o."
       ],
       [
-        "Duas geraÃ§Ãµes bastam para eleger a melhor ferramenta do mercado?",
-        "NÃ£o. O teste informa sobre essa tarefa e essas condiÃ§Ãµes, nÃ£o sobre todo uso possÃ­vel."
+        "Duas geraêÂ§êÂµes bastam para eleger a melhor ferramenta do mercado?",
+        "NêÂ£o. O teste informa sobre essa tarefa e essas condiêÂ§êÂµes, nêÂ£o sobre todo uso possêÂ­vel."
       ],
       [
-        "O fundo ficou Ã³timo, mas a identidade mudou. O que revisar primeiro?",
-        "A referÃªncia usada para a forma e a instruÃ§Ã£o que associa cada imagem a uma funÃ§Ã£o."
+        "O fundo ficou êÂ³timo, mas a identidade mudou. O que revisar primeiro?",
+        "A referêÂªncia usada para a forma e a instruêÂ§êÂ£o que associa cada imagem a uma funêÂ§êÂ£o."
       ]
     ],
-    "observacao": "As fotos da mesa mostram forma, ambiente e luz. Uma referÃªncia de ambiente nÃ£o precisa trocar o objeto."
+    "observacao": "As fotos da mesa mostram forma, ambiente e luz. Uma referêÂªncia de ambiente nêÂ£o precisa trocar o objeto."
   },
   {
     "titulo": "Guarde a receita e corrija uma coisa",
-    "entrega": "registrar uma tentativa e planejar uma correÃ§Ã£o localizada",
-    "dor": "VocÃª gostou de uma imagem, mas nÃ£o lembra como chegou nela. Sem registro, repetir ou corrigir vira outro trabalho.",
+    "entrega": "registrar uma tentativa e planejar uma correêÂ§êÂ£o localizada",
+    "dor": "VocêÂª gostou de uma imagem, mas nêÂ£o lembra como chegou nela. Sem registro, repetir ou corrigir vira outro trabalho.",
     "resumo": [
       "Guarde imagem, pedido e ferramenta juntos.",
-      "Escreva o defeito antes de pedir uma correÃ§Ã£o.",
-      "Mude uma decisÃ£o por tentativa."
+      "Escreva o defeito antes de pedir uma correêÂ§êÂ£o.",
+      "Mude uma decisêÂ£o por tentativa."
     ],
     "antes": "Melhore tudo e deixe mais profissional.",
-    "depois": "Abra o enquadramento para mostrar a alÃ§a inteira. Preserve a caneca terracota, o fundo creme e a luz suave.",
-    "ex1": "Joana guarda a foto aprovada junto do pedido. Assim consegue voltar Ã  referÃªncia quando prepara outra peÃ§a.",
-    "ex2": "Mauro vÃª a alÃ§a cortada e muda sÃ³ o enquadramento. Ele guarda as duas versÃµes para observar a diferenÃ§a.",
-    "confira": "Uma versÃ£o nova precisa resolver o defeito escolhido sem criar outro. Se a cor mudou, a correÃ§Ã£o ainda nÃ£o estÃ¡ aprovada.",
+    "depois": "Abra o enquadramento para mostrar a alêÂ§a inteira. Preserve a caneca terracota, o fundo creme e a luz suave.",
+    "ex1": "Joana guarda a foto aprovada junto do pedido. Assim consegue voltar êÂ  referêÂªncia quando prepara outra peêÂ§a.",
+    "ex2": "Mauro vêÂª a alêÂ§a cortada e muda sêÂ³ o enquadramento. Ele guarda as duas versêÂµes para observar a diferenêÂ§a.",
+    "confira": "Uma versêÂ£o nova precisa resolver o defeito escolhido sem criar outro. Se a cor mudou, a correêÂ§êÂ£o ainda nêÂ£o estêÂ¡ aprovada.",
     "campos": [
-      "VersÃ£o 01 â†’ alÃ§a cortada",
-      "Pedido da versÃ£o 02 â†’ abrir o enquadramento",
-      "AprovaÃ§Ã£o â†’ alÃ§a inteira e mesma cor"
+      "VersêÂ£o 01 ê¢â â alêÂ§a cortada",
+      "Pedido da versêÂ£o 02 ê¢â â abrir o enquadramento",
+      "AprovaêÂ§êÂ£o ê¢â â alêÂ§a inteira e mesma cor"
     ],
-    "tarefa": "Escreva o registro de uma revisÃ£o",
+    "tarefa": "Escreva o registro de uma revisêÂ£o",
     "passos": [
-      "Escolha uma imagem sua. Sem imagem, observe as duas fotos nas mÃ£os de Mauro na ilustraÃ§Ã£o: uma nÃ£o mostra a alÃ§a inteira.",
-      "Nas Notas, registre nome da imagem, data, ferramenta conhecida e um problema observÃ¡vel. Marque como desconhecido o que vocÃª nÃ£o sabe.",
-      "Escreva uma correÃ§Ã£o e duas caracterÃ­sticas que devem permanecer. Guarde a versÃ£o original antes de editar."
+      "Escolha uma imagem sua. Sem imagem, observe as duas fotos nas mêÂ£os de Mauro na ilustraêÂ§êÂ£o: uma nêÂ£o mostra a alêÂ§a inteira.",
+      "Nas Notas, registre nome da imagem, data, ferramenta conhecida e um problema observêÂ¡vel. Marque como desconhecido o que vocêÂª nêÂ£o sabe.",
+      "Escreva uma correêÂ§êÂ£o e duas caracterêÂ­sticas que devem permanecer. Guarde a versêÂ£o original antes de editar."
     ],
-    "pronto": "o registro permite entender o defeito e a correÃ§Ã£o proposta",
-    "molde": "Data: <dia>\nArquivo: <nome>\nFerramenta e versÃ£o: <nome ou desconhecido>\nPedido usado: <texto>\nDefeito: <um problema>\nAlterar: <uma decisÃ£o>\nPreservar: <duas caracterÃ­sticas>",
-    "calma": "NÃ£o lembra a configuraÃ§Ã£o anterior? Registre como desconhecida. O objetivo Ã© melhorar o registro a partir de agora.",
-    "q": "A alÃ§a melhorou, mas o produto ficou azul. Como avaliar?",
+    "pronto": "o registro permite entender o defeito e a correêÂ§êÂ£o proposta",
+    "molde": "Data: <dia>\nArquivo: <nome>\nFerramenta e versêÂ£o: <nome ou desconhecido>\nPedido usado: <texto>\nDefeito: <um problema>\nAlterar: <uma decisêÂ£o>\nPreservar: <duas caracterêÂ­sticas>",
+    "calma": "NêÂ£o lembra a configuraêÂ§êÂ£o anterior? Registre como desconhecida. O objetivo êÂ© melhorar o registro a partir de agora.",
+    "q": "A alêÂ§a melhorou, mas o produto ficou azul. Como avaliar?",
     "opcoes": [
-      "Aprovar a versÃ£o nova",
+      "Aprovar a versêÂ£o nova",
       "Reprovar pela cor alterada",
-      "Apagar a versÃ£o anterior"
+      "Apagar a versêÂ£o anterior"
     ],
     "correta": 1,
     "cartoes": [
       [
-        "VocÃª salvou sÃ³ o texto do pedido. O que ainda falta para revisar a peÃ§a?",
-        "A imagem, as referÃªncias e as condiÃ§Ãµes conhecidas de geraÃ§Ã£o."
+        "VocêÂª salvou sêÂ³ o texto do pedido. O que ainda falta para revisar a peêÂ§a?",
+        "A imagem, as referêÂªncias e as condiêÂ§êÂµes conhecidas de geraêÂ§êÂ£o."
       ],
       [
-        "Por que comparar versÃµes com mudanÃ§as pequenas?",
-        "Porque fica mais fÃ¡cil relacionar a alteraÃ§Ã£o pedida ao resultado observado."
+        "Por que comparar versêÂµes com mudanêÂ§as pequenas?",
+        "Porque fica mais fêÂ¡cil relacionar a alteraêÂ§êÂ£o pedida ao resultado observado."
       ],
       [
-        "TrÃªs tentativas repetiram o mesmo defeito. Qual caminho pode ser melhor?",
-        "Rever a referÃªncia ou editar a regiÃ£o problemÃ¡tica, em vez de repetir o mesmo pedido."
+        "TrêÂªs tentativas repetiram o mesmo defeito. Qual caminho pode ser melhor?",
+        "Rever a referêÂªncia ou editar a regiêÂ£o problemêÂ¡tica, em vez de repetir o mesmo pedido."
       ]
     ],
-    "observacao": "Nas fotos que Mauro segura, uma alÃ§a nÃ£o aparece inteira. A comparaÃ§Ã£o ajuda a nomear um defeito especÃ­fico."
+    "observacao": "Nas fotos que Mauro segura, uma alêÂ§a nêÂ£o aparece inteira. A comparaêÂ§êÂ£o ajuda a nomear um defeito especêÂ­fico."
   },
   {
     "titulo": "Escolha o assunto e o tamanho do plano",
     "entrega": "escrever dois enquadramentos para o mesmo produto",
-    "dor": "Quando o quadro tenta mostrar tudo, o assunto perde forÃ§a. O tamanho do plano decide o que o pÃºblico consegue perceber.",
+    "dor": "Quando o quadro tenta mostrar tudo, o assunto perde forêÂ§a. O tamanho do plano decide o que o pêÂºblico consegue perceber.",
     "resumo": [
-      "Declare o elemento principal e a aÃ§Ã£o.",
+      "Declare o elemento principal e a aêÂ§êÂ£o.",
       "Plano aberto mostra o ambiente.",
-      "Plano de detalhe mostra uma parte especÃ­fica."
+      "Plano de detalhe mostra uma parte especêÂ­fica."
     ],
-    "antes": "Uma caneca, flores, livros, cafÃ©, mÃ£os e uma cozinha inteira.",
-    "depois": "Uma Ãºnica caneca terracota sobre mesa clara. Plano de detalhe da alÃ§a, inteira no quadro. Fundo discreto e sem outros objetos.",
-    "ex1": "Joana escolhe a caneca como assunto. Ela retira da encomenda os objetos que competem com o trabalho da cerÃ¢mica.",
-    "ex2": "Mauro prepara duas peÃ§as: uma mostra a mesa de cafÃ©; a outra mostra o acabamento da alÃ§a.",
-    "confira": "O plano precisa combinar com a pergunta do comprador. Uma imagem do ambiente nÃ£o comprova um pequeno detalhe do acabamento.",
+    "antes": "Uma caneca, flores, livros, cafêÂ©, mêÂ£os e uma cozinha inteira.",
+    "depois": "Uma êÂºnica caneca terracota sobre mesa clara. Plano de detalhe da alêÂ§a, inteira no quadro. Fundo discreto e sem outros objetos.",
+    "ex1": "Joana escolhe a caneca como assunto. Ela retira da encomenda os objetos que competem com o trabalho da cerêÂ¢mica.",
+    "ex2": "Mauro prepara duas peêÂ§as: uma mostra a mesa de cafêÂ©; a outra mostra o acabamento da alêÂ§a.",
+    "confira": "O plano precisa combinar com a pergunta do comprador. Uma imagem do ambiente nêÂ£o comprova um pequeno detalhe do acabamento.",
     "campos": [
-      "Ambiente â†’ caneca dentro da cena de cafÃ©",
-      "Produto â†’ caneca inteira e legÃ­vel",
-      "Detalhe â†’ alÃ§a e acabamento"
+      "Ambiente ê¢â â caneca dentro da cena de cafêÂ©",
+      "Produto ê¢â â caneca inteira e legêÂ­vel",
+      "Detalhe ê¢â â alêÂ§a e acabamento"
     ],
     "tarefa": "Escreva dois pedidos de enquadramento",
     "passos": [
-      "Escolha um objeto da sua mesa e escreva sua caracterÃ­stica principal nas Notas.",
-      "FaÃ§a um pedido com o objeto inteiro. FaÃ§a outro dedicado a um detalhe, mantendo material e cor.",
+      "Escolha um objeto da sua mesa e escreva sua caracterêÂ­stica principal nas Notas.",
+      "FaêÂ§a um pedido com o objeto inteiro. FaêÂ§a outro dedicado a um detalhe, mantendo material e cor.",
       "Leia os pedidos e nomeie o que cada imagem vai ensinar a quem olha."
     ],
-    "pronto": "os dois pedidos tÃªm funÃ§Ãµes distintas e preservam o mesmo objeto",
-    "molde": "Assunto: <objeto e cor>.\nVersÃ£o A: objeto inteiro, cÃ¢mera na altura do objeto.\nVersÃ£o B: detalhe de <parte>, sem cortar o que preciso mostrar.\nPreservar em ambas: <material e caracterÃ­stica>.",
-    "calma": "Se o nome do plano confundir, descreva o recorte em palavras comuns: produto inteiro ou detalhe da alÃ§a.",
-    "q": "VocÃª quer mostrar a textura da borda. Qual recorte escolher?",
+    "pronto": "os dois pedidos têÂªm funêÂ§êÂµes distintas e preservam o mesmo objeto",
+    "molde": "Assunto: <objeto e cor>.\nVersêÂ£o A: objeto inteiro, cêÂ¢mera na altura do objeto.\nVersêÂ£o B: detalhe de <parte>, sem cortar o que preciso mostrar.\nPreservar em ambas: <material e caracterêÂ­stica>.",
+    "calma": "Se o nome do plano confundir, descreva o recorte em palavras comuns: produto inteiro ou detalhe da alêÂ§a.",
+    "q": "VocêÂª quer mostrar a textura da borda. Qual recorte escolher?",
     "opcoes": [
       "A cozinha inteira",
-      "O prÃ©dio visto de longe",
+      "O prêÂ©dio visto de longe",
       "Um detalhe da borda"
     ],
     "correta": 2,
@@ -196,47 +196,47 @@
       ],
       [
         "Como manter unidade ao variar o tamanho do plano?",
-        "Preservar identidade, material e cor; mudar apenas o recorte necessÃ¡rio."
+        "Preservar identidade, material e cor; mudar apenas o recorte necessêÂ¡rio."
       ],
       [
         "Uma cena tem seis objetos competindo. Qual pergunta simplifica o pedido?",
-        "Qual Ã© o assunto principal que a pessoa precisa reconhecer primeiro?"
+        "Qual êÂ© o assunto principal que a pessoa precisa reconhecer primeiro?"
       ]
     ],
     "observacao": "A moldura recorta o produto. Observe quanto do objeto e do ambiente permanece dentro dela."
   },
   {
-    "titulo": "Descreva a luz e a superfÃ­cie",
-    "entrega": "distinguir uma decisÃ£o de iluminaÃ§Ã£o de uma decisÃ£o de material",
-    "dor": "Uma superfÃ­cie pode parecer plÃ¡stica quando a intenÃ§Ã£o era cerÃ¢mica. Luz e textura precisam trabalhar juntas.",
+    "titulo": "Descreva a luz e a superfêÂ­cie",
+    "entrega": "distinguir uma decisêÂ£o de iluminaêÂ§êÂ£o de uma decisêÂ£o de material",
+    "dor": "Uma superfêÂ­cie pode parecer plêÂ¡stica quando a intenêÂ§êÂ£o era cerêÂ¢mica. Luz e textura precisam trabalhar juntas.",
     "resumo": [
       "Nomeie a fonte de luz.",
-      "Diga se a sombra Ã© suave ou marcada.",
-      "Descreva o material com sinais visÃ­veis."
+      "Diga se a sombra êÂ© suave ou marcada.",
+      "Descreva o material com sinais visêÂ­veis."
     ],
-    "antes": "Luz perfeita, textura linda e qualidade mÃ¡xima.",
-    "depois": "Caneca de cerÃ¢mica fosca com pequenas variaÃ§Ãµes do esmalte. Luz suave de janela lateral. Reflexos discretos, sem brilho de plÃ¡stico.",
-    "ex1": "Joana quer mostrar o esmalte fosco. Ela evita pedir reflexos intensos que escondem a textura da peÃ§a.",
-    "ex2": "Mauro coloca a caneca perto da janela para fotografar. Ele observa a sombra suave e as pequenas variaÃ§Ãµes da superfÃ­cie fosca.",
-    "confira": "Confira se o acabamento pedido permaneceu. CerÃ¢mica pode ser brilhante, mas uma peÃ§a definida como fosca nÃ£o deve virar uma superfÃ­cie espelhada.",
+    "antes": "Luz perfeita, textura linda e qualidade mêÂ¡xima.",
+    "depois": "Caneca de cerêÂ¢mica fosca com pequenas variaêÂ§êÂµes do esmalte. Luz suave de janela lateral. Reflexos discretos, sem brilho de plêÂ¡stico.",
+    "ex1": "Joana quer mostrar o esmalte fosco. Ela evita pedir reflexos intensos que escondem a textura da peêÂ§a.",
+    "ex2": "Mauro coloca a caneca perto da janela para fotografar. Ele observa a sombra suave e as pequenas variaêÂ§êÂµes da superfêÂ­cie fosca.",
+    "confira": "Confira se o acabamento pedido permaneceu. CerêÂ¢mica pode ser brilhante, mas uma peêÂ§a definida como fosca nêÂ£o deve virar uma superfêÂ­cie espelhada.",
     "campos": [
-      "Fonte â†’ janela lateral",
-      "Sombra â†’ transiÃ§Ã£o suave",
-      "Material â†’ cerÃ¢mica fosca com variaÃ§Ãµes discretas"
+      "Fonte ê¢â â janela lateral",
+      "Sombra ê¢â â transiêÂ§êÂ£o suave",
+      "Material ê¢â â cerêÂ¢mica fosca com variaêÂ§êÂµes discretas"
     ],
     "tarefa": "Crie uma ficha de luz e material",
     "passos": [
-      "Observe um objeto perto de uma janela. No celular, vocÃª tambÃ©m pode usar uma foto prÃ³pria.",
+      "Observe um objeto perto de uma janela. No celular, vocêÂª tambêÂ©m pode usar uma foto prêÂ³pria.",
       "Anote de onde vem a luz, como termina a sombra e quais sinais mostram o material.",
-      "Escreva um pedido com fonte, sombra e dois sinais da superfÃ­cie. Exemplo: janela lateral, sombra suave, esmalte fosco e pequenas irregularidades."
+      "Escreva um pedido com fonte, sombra e dois sinais da superfêÂ­cie. Exemplo: janela lateral, sombra suave, esmalte fosco e pequenas irregularidades."
     ],
-    "pronto": "o pedido descreve a luz e dois sinais da superfÃ­cie",
-    "molde": "Mostre <objeto> feito de <material>.\nA superfÃ­cie apresenta <dois sinais visÃ­veis>.\nIlumine com <fonte>, produzindo sombras <suaves ou marcadas>.\nPreserve <caracterÃ­stica do produto>.",
-    "calma": "NÃ£o precisa medir a luz. Compare uma sombra de borda dura com uma sombra que desaparece aos poucos.",
-    "q": "A cerÃ¢mica parece plÃ¡stico brilhante. O que revisar?",
+    "pronto": "o pedido descreve a luz e dois sinais da superfêÂ­cie",
+    "molde": "Mostre <objeto> feito de <material>.\nA superfêÂ­cie apresenta <dois sinais visêÂ­veis>.\nIlumine com <fonte>, produzindo sombras <suaves ou marcadas>.\nPreserve <caracterêÂ­stica do produto>.",
+    "calma": "NêÂ£o precisa medir a luz. Compare uma sombra de borda dura com uma sombra que desaparece aos poucos.",
+    "q": "A cerêÂ¢mica parece plêÂ¡stico brilhante. O que revisar?",
     "opcoes": [
       "Material e brilho",
-      "TÃ­tulo escolhido para a arte",
+      "TêÂ­tulo escolhido para a arte",
       "Quantidade de legendas"
     ],
     "correta": 0,
@@ -250,143 +250,143 @@
         "O resultado pode sugerir outro material e esconder a textura."
       ],
       [
-        "Por que informar a origem da iluminaÃ§Ã£o?",
-        "Ela orienta a direÃ§Ã£o das sombras e a coerÃªncia dos reflexos."
+        "Por que informar a origem da iluminaêÂ§êÂ£o?",
+        "Ela orienta a direêÂ§êÂ£o das sombras e a coerêÂªncia dos reflexos."
       ]
     ],
-    "observacao": "Compare a superfÃ­cie que Joana aponta com os reflexos da outra peÃ§a. Acabamento fosco e brilho sÃ£o sinais observÃ¡veis."
+    "observacao": "Compare a superfêÂ­cie que Joana aponta com os reflexos da outra peêÂ§a. Acabamento fosco e brilho sêÂ£o sinais observêÂ¡veis."
   },
   {
     "titulo": "Organize o quadro e a linguagem visual",
     "entrega": "montar um pedido organizado sem adjetivos vazios",
-    "dor": "Palavras como premium nÃ£o indicam onde o produto fica. ComposiÃ§Ã£o e estilo precisam virar escolhas que vocÃª consegue ver.",
+    "dor": "Palavras como premium nêÂ£o indicam onde o produto fica. ComposiêÂ§êÂ£o e estilo precisam virar escolhas que vocêÂª consegue ver.",
     "resumo": [
       "Escolha o lugar do assunto no quadro.",
-      "Reserve Ã¡rea livre quando houver texto depois.",
+      "Reserve êÂ¡rea livre quando houver texto depois.",
       "Traduza o estilo em cor, luz e textura."
     ],
-    "antes": "Imagem premium, incrÃ­vel, cARCKHÉtogrÃ¡fica e muito criativa.",
-    "depois": "Caneca inteira na metade inferior do quadro. Ãrea superior livre para tÃ­tulo posterior. Fundo creme, paleta terracota e luz suave de janela.",
-    "ex1": "Joana reserva espaÃ§o vazio para a futura legenda da campanha. Ela planeja isso antes de gerar a imagem.",
+    "antes": "Imagem premium, incrêÂ­vel, cARCKHêtogrêÂ¡fica e muito criativa.",
+    "depois": "Caneca inteira na metade inferior do quadro. êÂrea superior livre para têÂ­tulo posterior. Fundo creme, paleta terracota e luz suave de janela.",
+    "ex1": "Joana reserva espaêÂ§o vazio para a futura legenda da campanha. Ela planeja isso antes de gerar a imagem.",
     "ex2": "Mauro traduz acolhimento em luz suave, fundo creme e poucos objetos. Agora consegue revisar o resultado por escolhas concretas.",
-    "confira": "Cubra a Ã¡rea onde entrarÃ¡ o tÃ­tulo. O produto continua claro? Se o texto disputa espaÃ§o, reveja a composiÃ§Ã£o.",
+    "confira": "Cubra a êÂ¡rea onde entrarêÂ¡ o têÂ­tulo. O produto continua claro? Se o texto disputa espaêÂ§o, reveja a composiêÂ§êÂ£o.",
     "campos": [
-      "Assunto â†’ caneca inteira",
-      "Ãrea livre â†’ espaÃ§o para tÃ­tulo posterior",
-      "Estilo â†’ creme, terracota, luz suave"
+      "Assunto ê¢â â caneca inteira",
+      "êÂrea livre ê¢â â espaêÂ§o para têÂ­tulo posterior",
+      "Estilo ê¢â â creme, terracota, luz suave"
     ],
     "tarefa": "Reescreva um pedido cheio de adjetivos",
     "passos": [
       "Nas Notas, escreva um pedido simples com uma palavra vaga, como elegante.",
-      "Troque essa palavra por decisÃµes de cor, luz e organizaÃ§Ã£o dos elementos.",
-      "Confira no pedido o lugar previsto para produto e tÃ­tulo. Na ilustraÃ§Ã£o desta aula, cubra a Ã¡rea vazia com o dedo. A caneca deve continuar visÃ­vel."
+      "Troque essa palavra por decisêÂµes de cor, luz e organizaêÂ§êÂ£o dos elementos.",
+      "Confira no pedido o lugar previsto para produto e têÂ­tulo. Na ilustraêÂ§êÂ£o desta aula, cubra a êÂ¡rea vazia com o dedo. A caneca deve continuar visêÂ­vel."
     ],
-    "pronto": "o pedido indica assunto, organizaÃ§Ã£o e trÃªs escolhas visuais",
-    "molde": "Assunto: <objeto>.\nOrganizaÃ§Ã£o: <posiÃ§Ã£o e espaÃ§o livre>.\nLuz: <fonte e sombra>.\nPaleta: <cores>.\nMaterial: <aparÃªncia observÃ¡vel>.\nEvitar: <distraÃ§Ã£o especÃ­fica>.",
-    "calma": "Se um nome de estÃ©tica parecer abstrato, ignore o nome. Escreva as cores, a luz e o tipo de fundo.",
-    "q": "A arte receberÃ¡ um tÃ­tulo longo depois. O que planejar?",
+    "pronto": "o pedido indica assunto, organizaêÂ§êÂ£o e trêÂªs escolhas visuais",
+    "molde": "Assunto: <objeto>.\nOrganizaêÂ§êÂ£o: <posiêÂ§êÂ£o e espaêÂ§o livre>.\nLuz: <fonte e sombra>.\nPaleta: <cores>.\nMaterial: <aparêÂªncia observêÂ¡vel>.\nEvitar: <distraêÂ§êÂ£o especêÂ­fica>.",
+    "calma": "Se um nome de estêÂ©tica parecer abstrato, ignore o nome. Escreva as cores, a luz e o tipo de fundo.",
+    "q": "A arte receberêÂ¡ um têÂ­tulo longo depois. O que planejar?",
     "opcoes": [
       "Mais objetos de fundo",
-      "Ãrea livre para o texto",
+      "êÂrea livre para o texto",
       "Mais palavras no pedido"
     ],
     "correta": 1,
     "cartoes": [
       [
-        "Como transformar a palavra sofisticado em uma orientaÃ§Ã£o revisÃ¡vel?",
-        "Descrevendo cor, luz, textura e composiÃ§Ã£o, em vez de depender do adjetivo."
+        "Como transformar a palavra sofisticado em uma orientaêÂ§êÂ£o revisêÂ¡vel?",
+        "Descrevendo cor, luz, textura e composiêÂ§êÂ£o, em vez de depender do adjetivo."
       ],
       [
-        "Quando o espaÃ§o vazio tem uma funÃ§Ã£o prÃ¡tica?",
-        "Quando melhora a leitura do assunto ou reserva espaÃ§o para texto posterior."
+        "Quando o espaêÂ§o vazio tem uma funêÂ§êÂ£o prêÂ¡tica?",
+        "Quando melhora a leitura do assunto ou reserva espaêÂ§o para texto posterior."
       ],
       [
         "O estilo parece certo, mas o produto ficou pequeno. O que revisar?",
-        "A organizaÃ§Ã£o do quadro e a escala do assunto."
+        "A organizaêÂ§êÂ£o do quadro e a escala do assunto."
       ]
     ],
-    "observacao": "A Ã¡rea clara acima do produto pode receber um tÃ­tulo. Cubra esse espaÃ§o com o dedo: o produto continua visÃ­vel."
+    "observacao": "A êÂ¡rea clara acima do produto pode receber um têÂ­tulo. Cubra esse espaêÂ§o com o dedo: o produto continua visêÂ­vel."
   },
   {
     "titulo": "Separe formato, identidade e estilo",
-    "entrega": "escolher a proporÃ§Ã£o da imagem e o papel de duas referÃªncias",
-    "dor": "Uma referÃªncia bonita pode mudar o produto sem resolver o formato. SÃ£o decisÃµes diferentes e precisam de instruÃ§Ãµes prÃ³prias.",
+    "entrega": "escolher a proporêÂ§êÂ£o da imagem e o papel de duas referêÂªncias",
+    "dor": "Uma referêÂªncia bonita pode mudar o produto sem resolver o formato. SêÂ£o decisêÂµes diferentes e precisam de instruêÂ§êÂµes prêÂ³prias.",
     "resumo": [
-      "ProporÃ§Ã£o descreve o formato do quadro.",
-      "Identidade Ã© o que faz o objeto continuar reconhecÃ­vel.",
-      "Estilo orienta a aparÃªncia da cena."
+      "ProporêÂ§êÂ£o descreve o formato do quadro.",
+      "Identidade êÂ© o que faz o objeto continuar reconhecêÂ­vel.",
+      "Estilo orienta a aparêÂªncia da cena."
     ],
-    "antes": "Use esta imagem como referÃªncia de tudo.",
-    "depois": "Formato quadrado. Preserve a caneca da foto A. Da foto B, aproveite sÃ³ a paleta e a luz. NÃ£o copie o objeto da foto B.",
-    "ex1": "Joana escolhe o formato quadrado para a ficha do produto. Uma imagem com mais pontos nÃ£o muda sozinha esse formato.",
-    "ex2": "Mauro usa uma foto para a caneca e outra para o ambiente. Ele confere se a alÃ§a continua reconhecÃ­vel nas duas versÃµes.",
+    "antes": "Use esta imagem como referêÂªncia de tudo.",
+    "depois": "Formato quadrado. Preserve a caneca da foto A. Da foto B, aproveite sêÂ³ a paleta e a luz. NêÂ£o copie o objeto da foto B.",
+    "ex1": "Joana escolhe o formato quadrado para a ficha do produto. Uma imagem com mais pontos nêÂ£o muda sozinha esse formato.",
+    "ex2": "Mauro usa uma foto para a caneca e outra para o ambiente. Ele confere se a alêÂ§a continua reconhecêÂ­vel nas duas versêÂµes.",
     "confira": "Compare largura e altura separadamente da quantidade de pontos. Depois confira o objeto, antes de julgar a atmosfera.",
     "campos": [
-      "Formato: 512 Ã— 512 e 1024 Ã— 1024 continuam quadrados (1:1)",
-      "Identidade â†’ forma e alÃ§a da foto A",
-      "Estilo â†’ paleta e luz da foto B"
+      "Formato: 512 êâ 512 e 1024 êâ 1024 continuam quadrados (1:1)",
+      "Identidade ê¢â â forma e alêÂ§a da foto A",
+      "Estilo ê¢â â paleta e luz da foto B"
     ],
-    "tarefa": "Preencha uma ficha de formato e referÃªncias",
+    "tarefa": "Preencha uma ficha de formato e referêÂªncias",
     "passos": [
-      "Escolha onde a imagem serÃ¡ usada. Anote o formato exigido: por exemplo quadrado 1:1, horizontal 4:3 ou vertical 9:16.",
-      "Escolha uma referÃªncia prÃ³pria para o objeto. Descreva outra apenas para luz ou cor.",
-      "Escreva o pedido nas Notas. Confira se cada referÃªncia tem sÃ³ o papel escolhido."
+      "Escolha onde a imagem serêÂ¡ usada. Anote o formato exigido: por exemplo quadrado 1:1, horizontal 4:3 ou vertical 9:16.",
+      "Escolha uma referêÂªncia prêÂ³pria para o objeto. Descreva outra apenas para luz ou cor.",
+      "Escreva o pedido nas Notas. Confira se cada referêÂªncia tem sêÂ³ o papel escolhido."
     ],
     "pronto": "a ficha separa formato, identidade e estilo",
-    "molde": "Destino: <uso>.\nFormato: <quadrado, vertical ou horizontal>.\nReferÃªncia de identidade: <foto do produto>.\nReferÃªncia de estilo: <foto e caracterÃ­stica que interessa>.\nNÃ£o alterar: <forma que identifica o produto>.",
-    "calma": "Se a ferramenta nÃ£o oferece referÃªncias separadas, comece apenas com a foto do produto e descreva a luz por escrito.",
+    "molde": "Destino: <uso>.\nFormato: <quadrado, vertical ou horizontal>.\nReferêÂªncia de identidade: <foto do produto>.\nReferêÂªncia de estilo: <foto e caracterêÂ­stica que interessa>.\nNêÂ£o alterar: <forma que identifica o produto>.",
+    "calma": "Se a ferramenta nêÂ£o oferece referêÂªncias separadas, comece apenas com a foto do produto e descreva a luz por escrito.",
     "q": "Uma imagem quadrada ganhou mais pontos. O que mudou?",
     "opcoes": [
       "O formato virou vertical",
       "O detalhe virou garantido",
-      "A dimensÃ£o em pixels"
+      "A dimensêÂ£o em pixels"
     ],
     "correta": 2,
     "cartoes": [
       [
-        "Uma foto vertical tem obrigatoriamente mais definiÃ§Ã£o que uma quadrada?",
-        "NÃ£o. Formato e quantidade de pontos sÃ£o medidas diferentes."
+        "Uma foto vertical tem obrigatoriamente mais definiêÂ§êÂ£o que uma quadrada?",
+        "NêÂ£o. Formato e quantidade de pontos sêÂ£o medidas diferentes."
       ],
       [
-        "Por que separar referÃªncia de produto e referÃªncia de atmosfera?",
-        "Para evitar que a aparÃªncia da cena altere a identidade do objeto."
+        "Por que separar referêÂªncia de produto e referêÂªncia de atmosfera?",
+        "Para evitar que a aparêÂªncia da cena altere a identidade do objeto."
       ],
       [
-        "A ferramenta aceita sÃ³ uma referÃªncia. Qual vocÃª prioriza num catÃ¡logo?",
-        "A do produto, porque sua forma precisa continuar reconhecÃ­vel."
+        "A ferramenta aceita sêÂ³ uma referêÂªncia. Qual vocêÂª prioriza num catêÂ¡logo?",
+        "A do produto, porque sua forma precisa continuar reconhecêÂ­vel."
       ]
     ],
-    "observacao": "A moldura quadrada e a vertical mostram formatos diferentes. Mais pixels nÃ£o transformam um quadrado em retÃ¢ngulo."
+    "observacao": "A moldura quadrada e a vertical mostram formatos diferentes. Mais pixels nêÂ£o transformam um quadrado em retêÂ¢ngulo."
   },
   {
     "titulo": "Teste os controles que sua ferramenta oferece",
-    "entrega": "planejar um teste de intensidade com uma variÃ¡vel por vez",
-    "dor": "Mexer em todos os controles nÃ£o revela qual deles ajuda. Um teste pequeno torna a comparaÃ§Ã£o Ãºtil.",
+    "entrega": "planejar um teste de intensidade com uma variêÂ¡vel por vez",
+    "dor": "Mexer em todos os controles nêÂ£o revela qual deles ajuda. Um teste pequeno torna a comparaêÂ§êÂ£o êÂºtil.",
     "resumo": [
       "Nem toda ferramenta oferece os mesmos controles.",
       "Leia o que cada ajuste realmente faz.",
-      "Mude um valor e compare pelo mesmo critÃ©rio."
+      "Mude um valor e compare pelo mesmo critêÂ©rio."
     ],
-    "antes": "Aumentar todos os ajustes atÃ© o mÃ¡ximo.",
-    "depois": "Manter o mesmo pedido e a mesma referÃªncia. Alterar apenas a intensidade de estilo disponÃ­vel. Comparar forma e textura do produto.",
-    "ex1": "Joana aumenta a liberdade de estilo e observa se a textura ainda parece cerÃ¢mica. Ela nÃ£o muda a luz junto.",
-    "ex2": "Mauro encontra um controle de forÃ§a de ediÃ§Ã£o. Ele testa um valor menor para preservar mais a imagem original.",
-    "confira": "Mais processamento ou influÃªncia do texto nÃ£o significa qualidade garantida. Registre o efeito observado na sua ferramenta.",
+    "antes": "Aumentar todos os ajustes atêÂ© o mêÂ¡ximo.",
+    "depois": "Manter o mesmo pedido e a mesma referêÂªncia. Alterar apenas a intensidade de estilo disponêÂ­vel. Comparar forma e textura do produto.",
+    "ex1": "Joana aumenta a liberdade de estilo e observa se a textura ainda parece cerêÂ¢mica. Ela nêÂ£o muda a luz junto.",
+    "ex2": "Mauro encontra um controle de forêÂ§a de ediêÂ§êÂ£o. Ele testa um valor menor para preservar mais a imagem original.",
+    "confira": "Mais processamento ou influêÂªncia do texto nêÂ£o significa qualidade garantida. Registre o efeito observado na sua ferramenta.",
     "campos": [
-      "Fixo â†’ pedido, referÃªncia e formato",
-      "VariÃ¡vel â†’ um controle disponÃ­vel",
-      "CritÃ©rio â†’ forma preservada e textura coerente"
+      "Fixo ê¢â â pedido, referêÂªncia e formato",
+      "VariêÂ¡vel ê¢â â um controle disponêÂ­vel",
+      "CritêÂ©rio ê¢â â forma preservada e textura coerente"
     ],
     "tarefa": "Desenhe um teste de um controle",
     "passos": [
-      "Abra a ferramenta que vocÃª jÃ¡ usa. Leia a explicaÃ§Ã£o de um controle disponÃ­vel, sem comprar acesso novo.",
-      "Anote nas Notas o que ficarÃ¡ fixo e qual valor mudarÃ¡. Se nÃ£o houver controle, varie uma instruÃ§Ã£o de estilo no pedido.",
-      "Defina o critÃ©rio e o limite de duas tentativas. Gere apenas se houver acesso e saldo; caso contrÃ¡rio, deixe o teste planejado."
+      "Abra a ferramenta que vocêÂª jêÂ¡ usa. Leia a explicaêÂ§êÂ£o de um controle disponêÂ­vel, sem comprar acesso novo.",
+      "Anote nas Notas o que ficarêÂ¡ fixo e qual valor mudarêÂ¡. Se nêÂ£o houver controle, varie uma instruêÂ§êÂ£o de estilo no pedido.",
+      "Defina o critêÂ©rio e o limite de duas tentativas. Gere apenas se houver acesso e saldo; caso contrêÂ¡rio, deixe o teste planejado."
     ],
-    "pronto": "o plano tem uma variÃ¡vel, um critÃ©rio e limite de tentativas",
-    "molde": "Exemplo sem controle na interface:\nA: caneca terracota inteira, fundo creme, luz suave, aparÃªncia de fotografia.\nB: caneca terracota inteira, fundo creme, luz suave, aparÃªncia de aquarela.\nVariÃ¡vel: apenas a instruÃ§Ã£o de estilo.\nManter: produto, referÃªncia, formato e luz.\nComparar: contorno da alÃ§a e textura.\nLimite: duas tentativas. Estado: planejado.\n\nSe houver um controle de estilo:\nNome e funÃ§Ã£o: <leia na ferramenta>.\nValor A: <padrÃ£o>. Valor B: <pequena mudanÃ§a>.\nManter: <pedido, referÃªncia e formato>.\nComparar: <caracterÃ­stica visÃ­vel>.",
-    "calma": "NÃ£o encontrou esse controle? Isso nÃ£o impede a aula. Compare duas instruÃ§Ãµes de estilo mantendo o restante do pedido.",
-    "q": "Qual comparaÃ§Ã£o permite aprender sobre um controle?",
+    "pronto": "o plano tem uma variêÂ¡vel, um critêÂ©rio e limite de tentativas",
+    "molde": "Exemplo sem controle na interface:\nA: caneca terracota inteira, fundo creme, luz suave, aparêÂªncia de fotografia.\nB: caneca terracota inteira, fundo creme, luz suave, aparêÂªncia de aquarela.\nVariêÂ¡vel: apenas a instruêÂ§êÂ£o de estilo.\nManter: produto, referêÂªncia, formato e luz.\nComparar: contorno da alêÂ§a e textura.\nLimite: duas tentativas. Estado: planejado.\n\nSe houver um controle de estilo:\nNome e funêÂ§êÂ£o: <leia na ferramenta>.\nValor A: <padrêÂ£o>. Valor B: <pequena mudanêÂ§a>.\nManter: <pedido, referêÂªncia e formato>.\nComparar: <caracterêÂ­stica visêÂ­vel>.",
+    "calma": "NêÂ£o encontrou esse controle? Isso nêÂ£o impede a aula. Compare duas instruêÂ§êÂµes de estilo mantendo o restante do pedido.",
+    "q": "Qual comparaêÂ§êÂ£o permite aprender sobre um controle?",
     "opcoes": [
       "Um valor muda; o resto fica",
       "Todos os valores mudam juntos",
@@ -396,155 +396,155 @@
     "cartoes": [
       [
         "Um tutorial mostra um ajuste ausente na sua conta. Como agir?",
-        "Conferir os recursos da prÃ³pria interface e trabalhar com o que estÃ¡ disponÃ­vel."
+        "Conferir os recursos da prêÂ³pria interface e trabalhar com o que estêÂ¡ disponêÂ­vel."
       ],
       [
         "Por que evitar aumentar todos os valores de uma vez?",
-        "Porque o resultado nÃ£o mostra qual alteraÃ§Ã£o causou a diferenÃ§a."
+        "Porque o resultado nêÂ£o mostra qual alteraêÂ§êÂ£o causou a diferenêÂ§a."
       ],
       [
-        "Que observaÃ§Ã£o importa mais que um nÃºmero alto no controle?",
-        "Se o ajuste melhorou o critÃ©rio escolhido sem destruir caracterÃ­sticas necessÃ¡rias."
+        "Que observaêÂ§êÂ£o importa mais que um nêÂºmero alto no controle?",
+        "Se o ajuste melhorou o critêÂ©rio escolhido sem destruir caracterêÂ­sticas necessêÂ¡rias."
       ]
     ],
-    "observacao": "Duas imagens com acabamento diferente ajudam a escolher um critÃ©rio. A ilustraÃ§Ã£o nÃ£o mostra controles de uma ferramenta real."
+    "observacao": "Duas imagens com acabamento diferente ajudam a escolher um critêÂ©rio. A ilustraêÂ§êÂ£o nêÂ£o mostra controles de uma ferramenta real."
   },
   {
-    "titulo": "Guarde uma configuraÃ§Ã£o que vocÃª consegue explicar",
-    "entrega": "registrar uma receita testÃ¡vel sem prometer repetiÃ§Ã£o perfeita",
-    "dor": "Copiar um nÃºmero nÃ£o guarda uma pessoa nem um estilo. Uma receita Ãºtil documenta o conjunto de condiÃ§Ãµes.",
+    "titulo": "Guarde uma configuraêÂ§êÂ£o que vocêÂª consegue explicar",
+    "entrega": "registrar uma receita testêÂ¡vel sem prometer repetiêÂ§êÂ£o perfeita",
+    "dor": "Copiar um nêÂºmero nêÂ£o guarda uma pessoa nem um estilo. Uma receita êÂºtil documenta o conjunto de condiêÂ§êÂµes.",
     "resumo": [
-      "Registre os ajustes realmente disponÃ­veis.",
-      "Um nÃºmero inicial nÃ£o fixa a identidade.",
-      "Uma receita precisa de exemplo e critÃ©rio."
+      "Registre os ajustes realmente disponêÂ­veis.",
+      "Um nêÂºmero inicial nêÂ£o fixa a identidade.",
+      "Uma receita precisa de exemplo e critêÂ©rio."
     ],
-    "antes": "Anotar sÃ³ o nÃºmero inicial e esperar a mesma imagem em qualquer ferramenta.",
-    "depois": "Guardar pedido, referÃªncias, modelo informado, formato e controles usados. Comparar nova geraÃ§Ã£o pelo contorno e pela luz.",
-    "ex1": "Joana anota o valor inicial de aleatoriedade quando ele aparece. Ela tambÃ©m guarda a referÃªncia que define a caneca.",
-    "ex2": "Mauro salva uma receita chamada catÃ¡logo suave. Junto dela, mantÃ©m uma peÃ§a aprovada e os critÃ©rios que justificaram a escolha.",
-    "confira": "Uma receita nÃ£o Ã© uma garantia. MudanÃ§as de modelo ou interface podem mudar o resultado mesmo com os mesmos valores anotados.",
+    "antes": "Anotar sêÂ³ o nêÂºmero inicial e esperar a mesma imagem em qualquer ferramenta.",
+    "depois": "Guardar pedido, referêÂªncias, modelo informado, formato e controles usados. Comparar nova geraêÂ§êÂ£o pelo contorno e pela luz.",
+    "ex1": "Joana anota o valor inicial de aleatoriedade quando ele aparece. Ela tambêÂ©m guarda a referêÂªncia que define a caneca.",
+    "ex2": "Mauro salva uma receita chamada catêÂ¡logo suave. Junto dela, mantêÂ©m uma peêÂ§a aprovada e os critêÂ©rios que justificaram a escolha.",
+    "confira": "Uma receita nêÂ£o êÂ© uma garantia. MudanêÂ§as de modelo ou interface podem mudar o resultado mesmo com os mesmos valores anotados.",
     "campos": [
-      "Receita â†’ catÃ¡logo suave",
-      "ReferÃªncia â†’ caneca aprovada",
-      "CritÃ©rio â†’ alÃ§a inteira, fundo simples, luz suave"
+      "Receita ê¢â â catêÂ¡logo suave",
+      "ReferêÂªncia ê¢â â caneca aprovada",
+      "CritêÂ©rio ê¢â â alêÂ§a inteira, fundo simples, luz suave"
     ],
-    "tarefa": "Monte uma receita de geraÃ§Ã£o",
+    "tarefa": "Monte uma receita de geraêÂ§êÂ£o",
     "passos": [
       "Abra as Notas e copie o pedido de uma imagem sua. Sem imagem anterior, use o pedido preenchido na aula 1.",
-      "Acrescente ferramenta, modelo conhecido, proporÃ§Ã£o e referÃªncias. Escreva nÃ£o disponÃ­vel nos controles ausentes.",
-      "Adicione trÃªs critÃ©rios e o nome da imagem aprovada. Se ainda nÃ£o gerou, marque como receita a testar."
+      "Acrescente ferramenta, modelo conhecido, proporêÂ§êÂ£o e referêÂªncias. Escreva nêÂ£o disponêÂ­vel nos controles ausentes.",
+      "Adicione trêÂªs critêÂ©rios e o nome da imagem aprovada. Se ainda nêÂ£o gerou, marque como receita a testar."
     ],
     "pronto": "a receita distingue o que foi testado do que ainda precisa ser testado",
-    "molde": "Nome: catÃ¡logo suave. Estado: a testar.\nPedido: caneca terracota inteira, fundo creme, janela lateral suave, sem texto.\nFormato: quadrado 1:1.\nReferÃªncia: minha-foto-da-caneca.\nModelo: <nome observado ou desconhecido>.\nControles: <valores disponÃ­veis ou nÃ£o disponÃ­veis>.\nCritÃ©rios: uma alÃ§a inteira, fundo simples e sombra suave.",
-    "calma": "A ferramenta nÃ£o mostra um nÃºmero inicial? NÃ£o invente. Registre os dados que consegue observar.",
-    "q": "A receita ainda nÃ£o produziu uma imagem. Como nomeÃ¡-la?",
+    "molde": "Nome: catêÂ¡logo suave. Estado: a testar.\nPedido: caneca terracota inteira, fundo creme, janela lateral suave, sem texto.\nFormato: quadrado 1:1.\nReferêÂªncia: minha-foto-da-caneca.\nModelo: <nome observado ou desconhecido>.\nControles: <valores disponêÂ­veis ou nêÂ£o disponêÂ­veis>.\nCritêÂ©rios: uma alêÂ§a inteira, fundo simples e sombra suave.",
+    "calma": "A ferramenta nêÂ£o mostra um nêÂºmero inicial? NêÂ£o invente. Registre os dados que consegue observar.",
+    "q": "A receita ainda nêÂ£o produziu uma imagem. Como nomeêÂ¡-la?",
     "opcoes": [
       "Resultado garantido",
       "Receita a testar",
-      "ConfiguraÃ§Ã£o universal"
+      "ConfiguraêÂ§êÂ£o universal"
     ],
     "correta": 1,
     "cartoes": [
       [
-        "O mesmo nÃºmero inicial preserva um rosto entre modelos diferentes?",
-        "NÃ£o. Ele nÃ£o substitui uma referÃªncia de identidade."
+        "O mesmo nêÂºmero inicial preserva um rosto entre modelos diferentes?",
+        "NêÂ£o. Ele nêÂ£o substitui uma referêÂªncia de identidade."
       ],
       [
-        "O que torna uma configuraÃ§Ã£o salva Ãºtil para outra pessoa?",
-        "InstruÃ§Ãµes, referÃªncias, condiÃ§Ãµes conhecidas e critÃ©rios claros de avaliaÃ§Ã£o."
+        "O que torna uma configuraêÂ§êÂ£o salva êÂºtil para outra pessoa?",
+        "InstruêÂ§êÂµes, referêÂªncias, condiêÂ§êÂµes conhecidas e critêÂ©rios claros de avaliaêÂ§êÂ£o."
       ],
       [
         "Como documentar um controle ausente?",
-        "Registrar que nÃ£o estava disponÃ­vel naquela interface."
+        "Registrar que nêÂ£o estava disponêÂ­vel naquela interface."
       ]
     ],
-    "observacao": "Foto aprovada e amostras de cor ficam juntas. A referÃªncia faz parte da receita, junto do texto do pedido."
+    "observacao": "Foto aprovada e amostras de cor ficam juntas. A referêÂªncia faz parte da receita, junto do texto do pedido."
   },
   {
-    "titulo": "Aprove a imagem que vai orientar a sÃ©rie",
-    "entrega": "definir caracterÃ­sticas fixas e escolher uma imagem-base",
-    "dor": "Uma sÃ©rie perde unidade quando cada cena inventa outro produto. A referÃªncia principal precisa ser aprovada antes da variaÃ§Ã£o.",
+    "titulo": "Aprove a imagem que vai orientar a sêÂ©rie",
+    "entrega": "definir caracterêÂ­sticas fixas e escolher uma imagem-base",
+    "dor": "Uma sêÂ©rie perde unidade quando cada cena inventa outro produto. A referêÂªncia principal precisa ser aprovada antes da variaêÂ§êÂ£o.",
     "resumo": [
-      "Liste as caracterÃ­sticas que devem permanecer.",
-      "Escolha uma referÃªncia com forma visÃ­vel.",
-      "Reprove a base se ela jÃ¡ contÃ©m defeitos."
+      "Liste as caracterêÂ­sticas que devem permanecer.",
+      "Escolha uma referêÂªncia com forma visêÂ­vel.",
+      "Reprove a base se ela jêÂ¡ contêÂ©m defeitos."
     ],
-    "antes": "ComeÃ§ar seis cenas a partir de uma caneca cuja alÃ§a estÃ¡ escondida.",
-    "depois": "Usar uma imagem-base com a caneca inteira. Preservar terracota, uma alÃ§a oval e borda Ã­ntegra em todas as cenas.",
-    "ex1": "Joana define cor, alÃ§a e borda como caracterÃ­sticas fixas. A decoraÃ§Ã£o do ambiente pode mudar, mas o produto nÃ£o.",
-    "ex2": "Mauro escolhe a foto em que consegue conferir toda a caneca. Ele descarta uma versÃ£o bonita que esconde a alÃ§a.",
-    "confira": "Uma imagem-base com defeito tende a orientar as cenas para esse defeito. Corrija ou troque a base antes de ampliar a sÃ©rie.",
+    "antes": "ComeêÂ§ar seis cenas a partir de uma caneca cuja alêÂ§a estêÂ¡ escondida.",
+    "depois": "Usar uma imagem-base com a caneca inteira. Preservar terracota, uma alêÂ§a oval e borda êÂ­ntegra em todas as cenas.",
+    "ex1": "Joana define cor, alêÂ§a e borda como caracterêÂ­sticas fixas. A decoraêÂ§êÂ£o do ambiente pode mudar, mas o produto nêÂ£o.",
+    "ex2": "Mauro escolhe a foto em que consegue conferir toda a caneca. Ele descarta uma versêÂ£o bonita que esconde a alêÂ§a.",
+    "confira": "Uma imagem-base com defeito tende a orientar as cenas para esse defeito. Corrija ou troque a base antes de ampliar a sêÂ©rie.",
     "campos": [
-      "Fixo â†’ terracota, uma alÃ§a oval, borda inteira",
-      "VariÃ¡vel â†’ ambiente e enquadramento",
-      "Base aprovada â†’ produto legÃ­vel"
+      "Fixo ê¢â â terracota, uma alêÂ§a oval, borda inteira",
+      "VariêÂ¡vel ê¢â â ambiente e enquadramento",
+      "Base aprovada ê¢â â produto legêÂ­vel"
     ],
-    "tarefa": "Escolha sua referÃªncia principal",
+    "tarefa": "Escolha sua referêÂªncia principal",
     "passos": [
-      "Escolha uma foto prÃ³pria de produto. Se nÃ£o tiver, fotografe um objeto sobre fundo simples.",
-      "Anote trÃªs caracterÃ­sticas fixas nas Notas. Observe se todas aparecem claramente na foto.",
-      "Marque aprovada ou precisa de outra foto. Justifique pelo que estÃ¡ visÃ­vel, nÃ£o pela beleza geral."
+      "Escolha uma foto prêÂ³pria de produto. Se nêÂ£o tiver, fotografe um objeto sobre fundo simples.",
+      "Anote trêÂªs caracterêÂ­sticas fixas nas Notas. Observe se todas aparecem claramente na foto.",
+      "Marque aprovada ou precisa de outra foto. Justifique pelo que estêÂ¡ visêÂ­vel, nêÂ£o pela beleza geral."
     ],
-    "pronto": "a base permite conferir as trÃªs caracterÃ­sticas fixas",
-    "molde": "Produto: <nome>.\nCaracterÃ­sticas fixas: <1>, <2>, <3>.\nPode variar: <ambiente ou enquadramento>.\nBase escolhida: <arquivo>.\nDecisÃ£o e motivo: <aprovada ou revisar>.",
-    "calma": "Se nenhuma foto mostra tudo, faÃ§a uma foto simples. Uma referÃªncia clara ajuda mais que uma cena elaborada e confusa.",
-    "q": "A referÃªncia esconde a borda que precisa ser preservada. O que fazer?",
+    "pronto": "a base permite conferir as trêÂªs caracterêÂ­sticas fixas",
+    "molde": "Produto: <nome>.\nCaracterêÂ­sticas fixas: <1>, <2>, <3>.\nPode variar: <ambiente ou enquadramento>.\nBase escolhida: <arquivo>.\nDecisêÂ£o e motivo: <aprovada ou revisar>.",
+    "calma": "Se nenhuma foto mostra tudo, faêÂ§a uma foto simples. Uma referêÂªncia clara ajuda mais que uma cena elaborada e confusa.",
+    "q": "A referêÂªncia esconde a borda que precisa ser preservada. O que fazer?",
     "opcoes": [
       "Gerar mais dez cenas",
       "Aprovar pela atmosfera",
-      "Escolher uma base legÃ­vel"
+      "Escolher uma base legêÂ­vel"
     ],
     "correta": 2,
     "cartoes": [
       [
         "O que pode variar sem perder a identidade do produto?",
-        "Ambiente e enquadramento, desde que as caracterÃ­sticas fixas permaneÃ§am."
+        "Ambiente e enquadramento, desde que as caracterêÂ­sticas fixas permaneêÂ§am."
       ],
       [
-        "Por que revisar a referÃªncia antes de produzir uma campanha inteira?",
+        "Por que revisar a referêÂªncia antes de produzir uma campanha inteira?",
         "Porque erros da base podem se espalhar por todas as cenas."
       ],
       [
-        "Qual foto ajuda mais: dramÃ¡tica ou legÃ­vel?",
-        "Para definir identidade, a que permite observar com clareza as caracterÃ­sticas necessÃ¡rias."
+        "Qual foto ajuda mais: dramêÂ¡tica ou legêÂ­vel?",
+        "Para definir identidade, a que permite observar com clareza as caracterêÂ­sticas necessêÂ¡rias."
       ]
     ],
-    "observacao": "Compare o objeto e a referÃªncia. Forma, cor e alÃ§a precisam ser visÃ­veis para orientar a sÃ©rie."
+    "observacao": "Compare o objeto e a referêÂªncia. Forma, cor e alêÂ§a precisam ser visêÂ­veis para orientar a sêÂ©rie."
   },
   {
     "titulo": "Planeje cenas diferentes sem trocar o produto",
-    "entrega": "organizar seis cenas com funÃ§Ãµes e referÃªncias claras",
-    "dor": "Repetir o mesmo quadro nÃ£o conta uma histÃ³ria. Variar sem plano tambÃ©m pode mudar o produto.",
+    "entrega": "organizar seis cenas com funêÂ§êÂµes e referêÂªncias claras",
+    "dor": "Repetir o mesmo quadro nêÂ£o conta uma histêÂ³ria. Variar sem plano tambêÂ©m pode mudar o produto.",
     "resumo": [
-      "Cada cena precisa de uma funÃ§Ã£o.",
-      "A referÃªncia do produto continua fixa.",
-      "ReferÃªncias de ambiente tÃªm outro papel."
+      "Cada cena precisa de uma funêÂ§êÂ£o.",
+      "A referêÂªncia do produto continua fixa.",
+      "ReferêÂªncias de ambiente têÂªm outro papel."
     ],
     "antes": "Seis fotos bonitas, cada uma com uma caneca diferente.",
-    "depois": "Mesma caneca em seis funÃ§Ãµes: ambiente, escolha, uso, detalhe, conjunto e encerramento. Cada referÃªncia informa apenas sua parte.",
-    "ex1": "Joana separa a foto do produto da foto do ateliÃª. Assim o ambiente novo nÃ£o redefine a forma da caneca.",
-    "ex2": "Mauro planeja uma sequÃªncia que responde perguntas do comprador. Um detalhe mostra acabamento; uma cena de uso mostra escala.",
-    "confira": "Escreva a funÃ§Ã£o antes de gerar. Se duas cenas comunicam exatamente a mesma coisa, substitua uma por informaÃ§Ã£o que falta.",
+    "depois": "Mesma caneca em seis funêÂ§êÂµes: ambiente, escolha, uso, detalhe, conjunto e encerramento. Cada referêÂªncia informa apenas sua parte.",
+    "ex1": "Joana separa a foto do produto da foto do ateliêÂª. Assim o ambiente novo nêÂ£o redefine a forma da caneca.",
+    "ex2": "Mauro planeja uma sequêÂªncia que responde perguntas do comprador. Um detalhe mostra acabamento; uma cena de uso mostra escala.",
+    "confira": "Escreva a funêÂ§êÂ£o antes de gerar. Se duas cenas comunicam exatamente a mesma coisa, substitua uma por informaêÂ§êÂ£o que falta.",
     "campos": [
-      "Ambiente: caneca inteira no ateliÃª; mostra onde a peÃ§a nasce",
-      "Escolha: mÃ£o entre duas peÃ§as; mostra a decisÃ£o do comprador",
-      "Uso: mÃ£o segurando a alÃ§a; permite observar a escala",
-      "Detalhe: aproximaÃ§Ã£o do esmalte; mostra o acabamento",
+      "Ambiente: caneca inteira no ateliêÂª; mostra onde a peêÂ§a nasce",
+      "Escolha: mêÂ£o entre duas peêÂ§as; mostra a decisêÂ£o do comprador",
+      "Uso: mêÂ£o segurando a alêÂ§a; permite observar a escala",
+      "Detalhe: aproximaêÂ§êÂ£o do esmalte; mostra o acabamento",
       "Conjunto: caneca com pires na mesa; mostra o que acompanha",
-      "Encerramento: caneca inteira com espaÃ§o acima; recebe a mensagem depois"
+      "Encerramento: caneca inteira com espaêÂ§o acima; recebe a mensagem depois"
     ],
     "tarefa": "Planeje seis cenas no papel",
     "passos": [
-      "Escolha um produto prÃ³prio ou use a caneca fictÃ­cia do curso. Abra as Notas e crie seis linhas.",
-      "DÃª uma funÃ§Ã£o a cada linha: ambiente, escolha, uso, detalhe, conjunto e encerramento.",
-      "Em cada linha, anote enquadramento e referÃªncia necessÃ¡ria. Marque as trÃªs caracterÃ­sticas que devem permanecer em todas."
+      "Escolha um produto prêÂ³prio ou use a caneca fictêÂ­cia do curso. Abra as Notas e crie seis linhas.",
+      "DêÂª uma funêÂ§êÂ£o a cada linha: ambiente, escolha, uso, detalhe, conjunto e encerramento.",
+      "Em cada linha, anote enquadramento e referêÂªncia necessêÂ¡ria. Marque as trêÂªs caracterêÂ­sticas que devem permanecer em todas."
     ],
-    "pronto": "as seis cenas tÃªm funÃ§Ã£o distinta e identidade comum",
-    "molde": "Cena: <nÃºmero>.\nFunÃ§Ã£o: <o que ensina>.\nEnquadramento: <recorte>.\nReferÃªncia do produto: <arquivo>.\nReferÃªncia adicional e funÃ§Ã£o: <arquivo e papel>.\nPreservar: <caracterÃ­sticas>.",
-    "calma": "VocÃª nÃ£o precisa gerar as seis cenas agora. O objetivo Ã© descobrir se o conjunto faz sentido antes de gastar tentativas.",
-    "q": "Duas cenas mostram o mesmo detalhe sem acrescentar informaÃ§Ã£o. O que revisar?",
+    "pronto": "as seis cenas têÂªm funêÂ§êÂ£o distinta e identidade comum",
+    "molde": "Cena: <nêÂºmero>.\nFunêÂ§êÂ£o: <o que ensina>.\nEnquadramento: <recorte>.\nReferêÂªncia do produto: <arquivo>.\nReferêÂªncia adicional e funêÂ§êÂ£o: <arquivo e papel>.\nPreservar: <caracterêÂ­sticas>.",
+    "calma": "VocêÂª nêÂ£o precisa gerar as seis cenas agora. O objetivo êÂ© descobrir se o conjunto faz sentido antes de gastar tentativas.",
+    "q": "Duas cenas mostram o mesmo detalhe sem acrescentar informaêÂ§êÂ£o. O que revisar?",
     "opcoes": [
-      "A funÃ§Ã£o de uma das cenas",
+      "A funêÂ§êÂ£o de uma das cenas",
       "A cor de todo o produto",
       "O nome de todas as imagens"
     ],
@@ -552,50 +552,50 @@
     "cartoes": [
       [
         "Como usar uma foto de ambiente sem trocar a identidade do produto?",
-        "Associando explicitamente cada referÃªncia ao seu papel."
+        "Associando explicitamente cada referêÂªncia ao seu papel."
       ],
       [
-        "Por que dar uma funÃ§Ã£o a cada quadro antes de gerar?",
-        "Para evitar repetiÃ§Ã£o e verificar se a sequÃªncia comunica o que falta."
+        "Por que dar uma funêÂ§êÂ£o a cada quadro antes de gerar?",
+        "Para evitar repetiêÂ§êÂ£o e verificar se a sequêÂªncia comunica o que falta."
       ],
       [
         "Qual cena ajuda a observar a escala do objeto?",
-        "Uma cena de uso com uma relaÃ§Ã£o reconhecÃ­vel, como a mÃ£o segurando a caneca."
+        "Uma cena de uso com uma relaêÂ§êÂ£o reconhecêÂ­vel, como a mêÂ£o segurando a caneca."
       ]
     ],
-    "observacao": "Cada quadro tem uma funÃ§Ã£o: ambiente, escolha, uso, detalhe, conjunto e encerramento. Planejar nÃ£o equivale a gerar as peÃ§as finais."
+    "observacao": "Cada quadro tem uma funêÂ§êÂ£o: ambiente, escolha, uso, detalhe, conjunto e encerramento. Planejar nêÂ£o equivale a gerar as peêÂ§as finais."
   },
   {
-    "titulo": "Veja o conjunto e corrija a peÃ§a que destoa",
-    "entrega": "avaliar uma pequena sÃ©rie e indicar uma correÃ§Ã£o especÃ­fica",
-    "dor": "Uma imagem pode funcionar sozinha e quebrar a campanha. Comparar miniaturas torna essas diferenÃ§as mais fÃ¡ceis de perceber.",
+    "titulo": "Veja o conjunto e corrija a peêÂ§a que destoa",
+    "entrega": "avaliar uma pequena sêÂ©rie e indicar uma correêÂ§êÂ£o especêÂ­fica",
+    "dor": "Uma imagem pode funcionar sozinha e quebrar a campanha. Comparar miniaturas torna essas diferenêÂ§as mais fêÂ¡ceis de perceber.",
     "resumo": [
       "Veja as imagens juntas.",
-      "Procure diferenÃ§as de identidade e linguagem.",
-      "Corrija a peÃ§a responsÃ¡vel pelo problema."
+      "Procure diferenêÂ§as de identidade e linguagem.",
+      "Corrija a peêÂ§a responsêÂ¡vel pelo problema."
     ],
-    "antes": "RecomeÃ§ar a sÃ©rie inteira porque uma camisa mudou de cor.",
-    "depois": "Manter as cenas aprovadas. Na cena problemÃ¡tica, corrigir somente a camisa e conferir novamente o conjunto.",
-    "ex1": "Joana organiza trÃªs miniaturas numa folha. Ela percebe que uma caneca tem duas alÃ§as, apesar da luz parecida.",
-    "ex2": "Mauro mantÃ©m as duas peÃ§as corretas e revisa a terceira. Ele evita perder decisÃµes que jÃ¡ funcionavam.",
-    "confira": "Observe primeiro o produto, depois luz e paleta. DiferenÃ§as intencionais de enquadramento nÃ£o sÃ£o automaticamente erros.",
+    "antes": "RecomeêÂ§ar a sêÂ©rie inteira porque uma camisa mudou de cor.",
+    "depois": "Manter as cenas aprovadas. Na cena problemêÂ¡tica, corrigir somente a camisa e conferir novamente o conjunto.",
+    "ex1": "Joana organiza trêÂªs miniaturas numa folha. Ela percebe que uma caneca tem duas alêÂ§as, apesar da luz parecida.",
+    "ex2": "Mauro mantêÂ©m as duas peêÂ§as corretas e revisa a terceira. Ele evita perder decisêÂµes que jêÂ¡ funcionavam.",
+    "confira": "Observe primeiro o produto, depois luz e paleta. DiferenêÂ§as intencionais de enquadramento nêÂ£o sêÂ£o automaticamente erros.",
     "campos": [
-      "Imagem A â†’ uma alÃ§a, terracota, aprovada",
-      "Imagem B â†’ duas alÃ§as, revisar",
-      "Imagem C â†’ uma alÃ§a, terracota, aprovada"
+      "Imagem A ê¢â â uma alêÂ§a, terracota, aprovada",
+      "Imagem B ê¢â â duas alêÂ§as, revisar",
+      "Imagem C ê¢â â uma alêÂ§a, terracota, aprovada"
     ],
-    "tarefa": "FaÃ§a uma revisÃ£o de conjunto",
+    "tarefa": "FaêÂ§a uma revisêÂ£o de conjunto",
     "passos": [
-      "Abra trÃªs imagens prÃ³prias juntas na galeria ou coloque trÃªs fotos numa folha. Sem sÃ©rie pronta, use trÃªs fotos de um mesmo objeto.",
-      "Anote diferenÃ§as intencionais e problemas de identidade. Se suas trÃªs fotos estiverem corretas, registre isso e observe a foto da caneca azul na ilustraÃ§Ã£o da aula.",
-      "Escreva uma correÃ§Ã£o para a peÃ§a problemÃ¡tica. Sem defeitos na sua sÃ©rie, use o caso da caneca azul e peÃ§a para restaurar terracota, mantendo a forma."
+      "Abra trêÂªs imagens prêÂ³prias juntas na galeria ou coloque trêÂªs fotos numa folha. Sem sêÂ©rie pronta, use trêÂªs fotos de um mesmo objeto.",
+      "Anote diferenêÂ§as intencionais e problemas de identidade. Se suas trêÂªs fotos estiverem corretas, registre isso e observe a foto da caneca azul na ilustraêÂ§êÂ£o da aula.",
+      "Escreva uma correêÂ§êÂ£o para a peêÂ§a problemêÂ¡tica. Sem defeitos na sua sêÂ©rie, use o caso da caneca azul e peêÂ§a para restaurar terracota, mantendo a forma."
     ],
-    "pronto": "uma diferenÃ§a problemÃ¡tica estÃ¡ identificada e tem uma correÃ§Ã£o definida",
-    "molde": "PeÃ§a problemÃ¡tica: <nome>.\nDiferenÃ§a observada: <evidÃªncia>.\nÃ‰ intencional? <sim ou nÃ£o>.\nCorrigir: <uma parte>.\nPreservar: <restante da imagem>.",
-    "calma": "Se todas parecem diferentes, escolha primeiro uma Ãºnica caracterÃ­stica: a quantidade de alÃ§as. Depois passe Ã s cores.",
-    "q": "Uma cena tem duas alÃ§as; as outras estÃ£o corretas. Qual aÃ§Ã£o Ã© mais precisa?",
+    "pronto": "uma diferenêÂ§a problemêÂ¡tica estêÂ¡ identificada e tem uma correêÂ§êÂ£o definida",
+    "molde": "PeêÂ§a problemêÂ¡tica: <nome>.\nDiferenêÂ§a observada: <evidêÂªncia>.\nêâ° intencional? <sim ou nêÂ£o>.\nCorrigir: <uma parte>.\nPreservar: <restante da imagem>.",
+    "calma": "Se todas parecem diferentes, escolha primeiro uma êÂºnica caracterêÂ­stica: a quantidade de alêÂ§as. Depois passe êÂ s cores.",
+    "q": "Uma cena tem duas alêÂ§as; as outras estêÂ£o corretas. Qual aêÂ§êÂ£o êÂ© mais precisa?",
     "opcoes": [
-      "Trocar o estilo da sÃ©rie",
+      "Trocar o estilo da sêÂ©rie",
       "Corrigir a cena defeituosa",
       "Refazer todas as imagens"
     ],
@@ -606,353 +606,353 @@
         "Para perceber unidade de produto, escala, luz e paleta no conjunto."
       ],
       [
-        "Todo enquadramento diferente Ã© uma falha de consistÃªncia?",
-        "NÃ£o. A variaÃ§Ã£o pode ser planejada; o produto precisa continuar reconhecÃ­vel."
+        "Todo enquadramento diferente êÂ© uma falha de consistêÂªncia?",
+        "NêÂ£o. A variaêÂ§êÂ£o pode ser planejada; o produto precisa continuar reconhecêÂ­vel."
       ],
       [
-        "O que deve acompanhar um pedido de correÃ§Ã£o localizada?",
-        "A lista do que precisa permanecer para proteger as partes jÃ¡ aprovadas."
+        "O que deve acompanhar um pedido de correêÂ§êÂ£o localizada?",
+        "A lista do que precisa permanecer para proteger as partes jêÂ¡ aprovadas."
       ]
     ],
-    "observacao": "A peÃ§a azul destoa das duas terracota. Aqui a cor Ã© o problema; variar o enquadramento seria uma escolha possÃ­vel."
+    "observacao": "A peêÂ§a azul destoa das duas terracota. Aqui a cor êÂ© o problema; variar o enquadramento seria uma escolha possêÂ­vel."
   },
   {
-    "titulo": "Escolha o alcance da ediÃ§Ã£o",
-    "entrega": "distinguir correÃ§Ã£o da imagem inteira e correÃ§Ã£o de uma regiÃ£o",
-    "dor": "Um defeito pequeno nÃ£o exige alterar toda a cena. Delimitar a Ã¡rea ajuda a preservar o que jÃ¡ funciona.",
+    "titulo": "Escolha o alcance da ediêÂ§êÂ£o",
+    "entrega": "distinguir correêÂ§êÂ£o da imagem inteira e correêÂ§êÂ£o de uma regiêÂ£o",
+    "dor": "Um defeito pequeno nêÂ£o exige alterar toda a cena. Delimitar a êÂ¡rea ajuda a preservar o que jêÂ¡ funciona.",
     "resumo": [
-      "EdiÃ§Ã£o global afeta a imagem inteira.",
-      "EdiÃ§Ã£o local altera uma regiÃ£o.",
-      "A marcaÃ§Ã£o precisa cobrir a Ã¡rea relevante."
+      "EdiêÂ§êÂ£o global afeta a imagem inteira.",
+      "EdiêÂ§êÂ£o local altera uma regiêÂ£o.",
+      "A marcaêÂ§êÂ£o precisa cobrir a êÂ¡rea relevante."
     ],
     "antes": "Mudar toda a imagem para retirar uma pequena mancha do fundo.",
     "depois": "Marcar apenas a mancha e uma pequena borda ao redor. Reconstruir o fundo creme, preservando caneca, sombra e enquadramento.",
-    "ex1": "Joana escolhe uma correÃ§Ã£o global quando a cena toda estÃ¡ escura. Para uma mancha isolada, ela prefere uma correÃ§Ã£o local.",
-    "ex2": "Mauro marca a regiÃ£o do fundo que precisa mudar. Ele confere se a seleÃ§Ã£o encostou na borda da caneca.",
-    "confira": "Depois da ediÃ§Ã£o, olhe a borda da regiÃ£o corrigida. Uma mancha pode desaparecer e deixar uma emenda visÃ­vel.",
+    "ex1": "Joana escolhe uma correêÂ§êÂ£o global quando a cena toda estêÂ¡ escura. Para uma mancha isolada, ela prefere uma correêÂ§êÂ£o local.",
+    "ex2": "Mauro marca a regiêÂ£o do fundo que precisa mudar. Ele confere se a seleêÂ§êÂ£o encostou na borda da caneca.",
+    "confira": "Depois da ediêÂ§êÂ£o, olhe a borda da regiêÂ£o corrigida. Uma mancha pode desaparecer e deixar uma emenda visêÂ­vel.",
     "campos": [
-      "Problema em toda a cena â†’ ajuste global",
-      "Problema numa regiÃ£o â†’ ajuste local",
-      "ConferÃªncia â†’ emenda, contorno e sombra"
+      "Problema em toda a cena ê¢â â ajuste global",
+      "Problema numa regiêÂ£o ê¢â â ajuste local",
+      "ConferêÂªncia ê¢â â emenda, contorno e sombra"
     ],
-    "tarefa": "Planeje uma ediÃ§Ã£o localizada",
+    "tarefa": "Planeje uma ediêÂ§êÂ£o localizada",
     "passos": [
       "Escolha uma imagem sua e localize um defeito pequeno. Sem imagem, use o caso da mancha no fundo descrito nesta aula.",
-      "Anote ou desenhe no papel a regiÃ£o que pode mudar. Declare as Ã¡reas que precisam permanecer.",
-      "Escreva o pedido de ediÃ§Ã£o e trÃªs pontos para conferir depois. Use uma cÃ³pia caso execute a ediÃ§Ã£o."
+      "Anote ou desenhe no papel a regiêÂ£o que pode mudar. Declare as êÂ¡reas que precisam permanecer.",
+      "Escreva o pedido de ediêÂ§êÂ£o e trêÂªs pontos para conferir depois. Use uma cêÂ³pia caso execute a ediêÂ§êÂ£o."
     ],
-    "pronto": "o alcance da mudanÃ§a e as regiÃµes preservadas estÃ£o claros",
-    "molde": "Corrigir apenas: <regiÃ£o>.\nReconstruir como: <aparÃªncia>.\nPreservar: <produto, sombra e quadro>.\nDepois conferir: <borda, textura e contato>.",
-    "calma": "Sua ferramenta nÃ£o deixa marcar uma regiÃ£o? Planeje a mudanÃ§a por escrito e use um editor que vocÃª jÃ¡ conheÃ§a quando precisar executar.",
-    "q": "SÃ³ uma mancha do fundo estÃ¡ errada. Qual alcance escolher?",
+    "pronto": "o alcance da mudanêÂ§a e as regiêÂµes preservadas estêÂ£o claros",
+    "molde": "Corrigir apenas: <regiêÂ£o>.\nReconstruir como: <aparêÂªncia>.\nPreservar: <produto, sombra e quadro>.\nDepois conferir: <borda, textura e contato>.",
+    "calma": "Sua ferramenta nêÂ£o deixa marcar uma regiêÂ£o? Planeje a mudanêÂ§a por escrito e use um editor que vocêÂª jêÂ¡ conheêÂ§a quando precisar executar.",
+    "q": "SêÂ³ uma mancha do fundo estêÂ¡ errada. Qual alcance escolher?",
     "opcoes": [
-      "A cena inteira sem restriÃ§Ãµes",
+      "A cena inteira sem restriêÂ§êÂµes",
       "Todas as imagens da campanha",
-      "A regiÃ£o da mancha"
+      "A regiêÂ£o da mancha"
     ],
     "correta": 2,
     "cartoes": [
       [
         "Quando um ajuste global faz sentido?",
-        "Quando o problema afeta a imagem inteira, como uma exposiÃ§Ã£o geral inadequada."
+        "Quando o problema afeta a imagem inteira, como uma exposiêÂ§êÂ£o geral inadequada."
       ],
       [
-        "O que observar na borda de uma regiÃ£o reconstruÃ­da?",
-        "Emendas, diferenÃ§as de textura e cortes indevidos no objeto."
+        "O que observar na borda de uma regiêÂ£o reconstruêÂ­da?",
+        "Emendas, diferenêÂ§as de textura e cortes indevidos no objeto."
       ],
       [
         "Por que preservar a sombra ao corrigir o fundo?",
-        "Porque ela ajuda a manter o contato e a coerÃªncia do objeto com a superfÃ­cie."
+        "Porque ela ajuda a manter o contato e a coerêÂªncia do objeto com a superfêÂ­cie."
       ]
     ],
-    "observacao": "A pequena marcaÃ§Ã£o cobre a mancha do fundo. O restante do objeto deve ser protegido durante a correÃ§Ã£o.",
-    "pedido_complementar": "Edite uma cÃ³pia da imagem. Remova apenas a mancha indicada no fundo e reconstrua o fundo creme nessa regiÃ£o. Preserve caneca, contorno, cor, enquadramento e sombra. NÃ£o amplie o quadro.",
-    "conferencia_complementar": "Compare a regiÃ£o corrigida e sua borda. Confira se a mancha sumiu, se hÃ¡ emenda e se o produto e a sombra permaneceram iguais."
+    "observacao": "A pequena marcaêÂ§êÂ£o cobre a mancha do fundo. O restante do objeto deve ser protegido durante a correêÂ§êÂ£o.",
+    "pedido_complementar": "Edite uma cêÂ³pia da imagem. Remova apenas a mancha indicada no fundo e reconstrua o fundo creme nessa regiêÂ£o. Preserve caneca, contorno, cor, enquadramento e sombra. NêÂ£o amplie o quadro.",
+    "conferencia_complementar": "Compare a regiêÂ£o corrigida e sua borda. Confira se a mancha sumiu, se hêÂ¡ emenda e se o produto e a sombra permaneceram iguais."
   },
   {
-    "titulo": "Amplie o quadro e confira a integraÃ§Ã£o",
-    "entrega": "planejar uma expansÃ£o de imagem sem perder contato e perspectiva",
-    "dor": "Criar espaÃ§o ao redor do produto pode resolver o formato. Mas o fundo novo precisa combinar com a cena existente.",
+    "titulo": "Amplie o quadro e confira a integraêÂ§êÂ£o",
+    "entrega": "planejar uma expansêÂ£o de imagem sem perder contato e perspectiva",
+    "dor": "Criar espaêÂ§o ao redor do produto pode resolver o formato. Mas o fundo novo precisa combinar com a cena existente.",
     "resumo": [
-      "Expandir cria conteÃºdo fora da Ã¡rea original.",
+      "Expandir cria conteêÂºdo fora da êÂ¡rea original.",
       "Preserve escala e perspectiva do objeto.",
       "Confira luz, sombra e contato com a mesa."
     ],
-    "antes": "Esticar a caneca para preencher uma peÃ§a horizontal.",
-    "depois": "Preservar a caneca e ampliar o fundo creme nas laterais. Manter a mesa, a perspectiva e a direÃ§Ã£o da sombra existente.",
+    "antes": "Esticar a caneca para preencher uma peêÂ§a horizontal.",
+    "depois": "Preservar a caneca e ampliar o fundo creme nas laterais. Manter a mesa, a perspectiva e a direêÂ§êÂ£o da sombra existente.",
     "ex1": "Joana precisa de uma faixa horizontal. Ela amplia o ambiente em vez de deformar a caneca.",
-    "ex2": "Mauro vÃª que a peÃ§a parece flutuar apÃ³s uma montagem. Ele pede uma sombra de contato coerente com a mesa.",
-    "confira": "ExpansÃ£o inventa conteÃºdo novo. NÃ£o trate detalhes criados fora do quadro como documentaÃ§Ã£o do local original.",
+    "ex2": "Mauro vêÂª que a peêÂ§a parece flutuar apêÂ³s uma montagem. Ele pede uma sombra de contato coerente com a mesa.",
+    "confira": "ExpansêÂ£o inventa conteêÂºdo novo. NêÂ£o trate detalhes criados fora do quadro como documentaêÂ§êÂ£o do local original.",
     "campos": [
-      "Objeto â†’ mesma escala e contorno",
-      "Fundo novo â†’ continuidade da mesa",
-      "Contato â†’ sombra junto da base"
+      "Objeto ê¢â â mesma escala e contorno",
+      "Fundo novo ê¢â â continuidade da mesa",
+      "Contato ê¢â â sombra junto da base"
     ],
-    "tarefa": "Escreva uma expansÃ£o verificÃ¡vel",
+    "tarefa": "Escreva uma expansêÂ£o verificêÂ¡vel",
     "passos": [
-      "Escolha uma foto prÃ³pria ou imagine a caneca num quadro quadrado. Defina um destino horizontal.",
-      "Nas Notas, indique onde precisa de espaÃ§o e o que deve continuar intacto.",
-      "Liste quatro verificaÃ§Ãµes: escala, perspectiva, luz e contato. Se editar, compare a cÃ³pia com o original."
+      "Escolha uma foto prêÂ³pria ou imagine a caneca num quadro quadrado. Defina um destino horizontal.",
+      "Nas Notas, indique onde precisa de espaêÂ§o e o que deve continuar intacto.",
+      "Liste quatro verificaêÂ§êÂµes: escala, perspectiva, luz e contato. Se editar, compare a cêÂ³pia com o original."
     ],
-    "pronto": "a expansÃ£o prevista nÃ£o exige deformar o produto",
-    "molde": "Amplie o fundo para <formato>.\nMantenha <objeto> com a mesma forma e escala.\nContinue <mesa e fundo>.\nPreserve a direÃ§Ã£o da luz e a sombra de contato.\nNÃ£o acrescente outros objetos.",
-    "calma": "Se nÃ£o sabe avaliar perspectiva, observe a borda da mesa. Ela deve continuar numa direÃ§Ã£o coerente na parte nova.",
+    "pronto": "a expansêÂ£o prevista nêÂ£o exige deformar o produto",
+    "molde": "Amplie o fundo para <formato>.\nMantenha <objeto> com a mesma forma e escala.\nContinue <mesa e fundo>.\nPreserve a direêÂ§êÂ£o da luz e a sombra de contato.\nNêÂ£o acrescente outros objetos.",
+    "calma": "Se nêÂ£o sabe avaliar perspectiva, observe a borda da mesa. Ela deve continuar numa direêÂ§êÂ£o coerente na parte nova.",
     "q": "A caneca parece suspensa depois da montagem. O que conferir?",
     "opcoes": [
       "Contato e sombra na base",
-      "Nome escolhido para a peÃ§a",
-      "NÃºmero de pastas do projeto"
+      "Nome escolhido para a peêÂ§a",
+      "NêÂºmero de pastas do projeto"
     ],
     "correta": 0,
     "cartoes": [
       [
-        "Por que nÃ£o esticar o objeto para mudar o formato da imagem?",
-        "Porque isso altera suas proporÃ§Ãµes. Ã‰ melhor recortar ou expandir o ambiente conforme o uso."
+        "Por que nêÂ£o esticar o objeto para mudar o formato da imagem?",
+        "Porque isso altera suas proporêÂ§êÂµes. êâ° melhor recortar ou expandir o ambiente conforme o uso."
       ],
       [
-        "O fundo criado alÃ©m da foto comprova como era o local?",
-        "NÃ£o. Ã‰ conteÃºdo inventado pela expansÃ£o."
+        "O fundo criado alêÂ©m da foto comprova como era o local?",
+        "NêÂ£o. êâ° conteêÂºdo inventado pela expansêÂ£o."
       ],
       [
-        "Quais pistas ajudam um objeto inserido a pertencer Ã  cena?",
+        "Quais pistas ajudam um objeto inserido a pertencer êÂ  cena?",
         "Escala, perspectiva, luz e sombra de contato coerentes."
       ]
     ],
-    "observacao": "O fundo cresce ao redor do quadro original. O objeto nÃ£o precisa ser esticado para caber num formato horizontal."
+    "observacao": "O fundo cresce ao redor do quadro original. O objeto nêÂ£o precisa ser esticado para caber num formato horizontal."
   },
   {
-    "titulo": "Mantenha o texto editÃ¡vel e registre a mudanÃ§a",
-    "entrega": "planejar texto em camada separada e registrar o plano de uma comparaÃ§Ã£o",
-    "dor": "Uma palavra errada pode inutilizar uma arte pronta. Separar texto da imagem facilita a correÃ§Ã£o e a reutilizaÃ§Ã£o.",
+    "titulo": "Mantenha o texto editêÂ¡vel e registre a mudanêÂ§a",
+    "entrega": "planejar texto em camada separada e registrar o plano de uma comparaêÂ§êÂ£o",
+    "dor": "Uma palavra errada pode inutilizar uma arte pronta. Separar texto da imagem facilita a correêÂ§êÂ£o e a reutilizaêÂ§êÂ£o.",
     "resumo": [
-      "Gere a cena com espaÃ§o para o texto.",
-      "Escreva tÃ­tulos num editor que permita corrigir.",
-      "Planeje uma comparaÃ§Ã£o com recorte semelhante."
+      "Gere a cena com espaêÂ§o para o texto.",
+      "Escreva têÂ­tulos num editor que permita corrigir.",
+      "Planeje uma comparaêÂ§êÂ£o com recorte semelhante."
     ],
-    "antes": "Regerar o produto inteiro para corrigir uma letra do tÃ­tulo.",
-    "depois": "Guardar a imagem sem texto. Adicionar o tÃ­tulo numa camada editÃ¡vel e corrigir apenas a palavra necessÃ¡ria.",
-    "ex1": "Joana reserva espaÃ§o no quadro e escreve o tÃ­tulo depois. Assim troca a mensagem sem alterar o produto.",
-    "ex2": "Mauro apresenta o antes e depois com o mesmo tamanho. A diferenÃ§a mostra a correÃ§Ã£o real, sem favorecer uma versÃ£o pelo recorte.",
-    "confira": "Leia o texto no tamanho em que serÃ¡ publicado. Conferir apenas a imagem ampliada pode esconder um problema de leitura no celular.",
+    "antes": "Regerar o produto inteiro para corrigir uma letra do têÂ­tulo.",
+    "depois": "Guardar a imagem sem texto. Adicionar o têÂ­tulo numa camada editêÂ¡vel e corrigir apenas a palavra necessêÂ¡ria.",
+    "ex1": "Joana reserva espaêÂ§o no quadro e escreve o têÂ­tulo depois. Assim troca a mensagem sem alterar o produto.",
+    "ex2": "Mauro apresenta o antes e depois com o mesmo tamanho. A diferenêÂ§a mostra a correêÂ§êÂ£o real, sem favorecer uma versêÂ£o pelo recorte.",
+    "confira": "Leia o texto no tamanho em que serêÂ¡ publicado. Conferir apenas a imagem ampliada pode esconder um problema de leitura no celular.",
     "campos": [
-      "Imagem â†’ produto e espaÃ§o livre",
-      "Texto â†’ elemento separado e corrigÃ­vel",
-      "Registro â†’ problema, intervenÃ§Ã£o e resultado"
+      "Imagem ê¢â â produto e espaêÂ§o livre",
+      "Texto ê¢â â elemento separado e corrigêÂ­vel",
+      "Registro ê¢â â problema, intervenêÂ§êÂ£o e resultado"
     ],
-    "tarefa": "Prepare o plano de texto e revisÃ£o",
+    "tarefa": "Prepare o plano de texto e revisêÂ£o",
     "passos": [
-      "Escolha uma imagem prÃ³pria e escreva um tÃ­tulo curto. Pode usar papel ou as Notas do celular.",
-      "Indique onde haverÃ¡ Ã¡rea livre e qual editor conhecido poderÃ¡ manter o texto separado. Se nÃ£o conhece um, escreva editor a escolher: esta prÃ¡tica Ã© um plano.",
-      "Escreva como mostrarÃ¡ o antes e depois: mesmo recorte, mesmo tamanho e uma frase sobre a mudanÃ§a."
+      "Escolha uma imagem prêÂ³pria e escreva um têÂ­tulo curto. Pode usar papel ou as Notas do celular.",
+      "Indique onde haverêÂ¡ êÂ¡rea livre e qual editor conhecido poderêÂ¡ manter o texto separado. Se nêÂ£o conhece um, escreva editor a escolher: esta prêÂ¡tica êÂ© um plano.",
+      "Escreva como mostrarêÂ¡ o antes e depois: mesmo recorte, mesmo tamanho e uma frase sobre a mudanêÂ§a."
     ],
-    "pronto": "texto e imagem tÃªm papÃ©is separados e a comparaÃ§Ã£o tem um critÃ©rio",
-    "molde": "Imagem-base: <arquivo sem texto>.\nTÃ­tulo: <texto exato>.\nÃrea livre: <descriÃ§Ã£o>.\nAntes: <problema>. Depois: <mudanÃ§a>.\nComparaÃ§Ã£o: mesmo recorte e tamanho.",
-    "calma": "NÃ£o usa um editor com camadas? Guarde sempre a versÃ£o sem texto. Isso permite refazer a legenda sem reconstruir a imagem.",
-    "q": "O tÃ­tulo tem um erro de grafia. Qual organizaÃ§Ã£o facilita corrigir?",
+    "pronto": "texto e imagem têÂªm papêÂ©is separados e a comparaêÂ§êÂ£o tem um critêÂ©rio",
+    "molde": "Imagem-base: <arquivo sem texto>.\nTêÂ­tulo: <texto exato>.\nêÂrea livre: <descriêÂ§êÂ£o>.\nAntes: <problema>. Depois: <mudanêÂ§a>.\nComparaêÂ§êÂ£o: mesmo recorte e tamanho.",
+    "calma": "NêÂ£o usa um editor com camadas? Guarde sempre a versêÂ£o sem texto. Isso permite refazer a legenda sem reconstruir a imagem.",
+    "q": "O têÂ­tulo tem um erro de grafia. Qual organizaêÂ§êÂ£o facilita corrigir?",
     "opcoes": [
       "Texto fundido sem original",
       "Texto em camada separada",
-      "Imagem salva sÃ³ em miniatura"
+      "Imagem salva sêÂ³ em miniatura"
     ],
     "correta": 1,
     "cartoes": [
       [
-        "Qual versÃ£o guardar antes de acrescentar uma legenda?",
-        "A imagem limpa, sem texto, para permitir novas composiÃ§Ãµes."
+        "Qual versêÂ£o guardar antes de acrescentar uma legenda?",
+        "A imagem limpa, sem texto, para permitir novas composiêÂ§êÂµes."
       ],
       [
         "Como evitar um antes e depois enganoso?",
-        "Comparando versÃµes no mesmo tamanho e recorte, com a mudanÃ§a declarada."
+        "Comparando versêÂµes no mesmo tamanho e recorte, com a mudanêÂ§a declarada."
       ],
       [
-        "Onde conferir se um tÃ­tulo pode ser lido?",
+        "Onde conferir se um têÂ­tulo pode ser lido?",
         "No tamanho e no dispositivo previstos para o uso final."
       ]
     ],
-    "observacao": "A folha transparente representa uma camada separada. A imagem limpa continua guardada para outra composiÃ§Ã£o."
+    "observacao": "A folha transparente representa uma camada separada. A imagem limpa continua guardada para outra composiêÂ§êÂ£o."
   },
   {
-    "titulo": "AmpliaÃ§Ã£o nÃ£o recupera uma verdade perdida",
+    "titulo": "AmpliaêÂ§êÂ£o nêÂ£o recupera uma verdade perdida",
     "entrega": "distinguir aumento de tamanho de detalhe inventado",
-    "dor": "Uma imagem ampliada pode parecer mais nÃ­tida e ainda inventar textura. AparÃªncia convincente nÃ£o comprova fidelidade ao objeto.",
+    "dor": "Uma imagem ampliada pode parecer mais nêÂ­tida e ainda inventar textura. AparêÂªncia convincente nêÂ£o comprova fidelidade ao objeto.",
     "resumo": [
-      "DimensÃµes precisam servir ao destino.",
-      "Aumentar a imagem nÃ£o garante detalhe verdadeiro.",
-      "Compare a versÃ£o ampliada com a referÃªncia."
+      "DimensêÂµes precisam servir ao destino.",
+      "Aumentar a imagem nêÂ£o garante detalhe verdadeiro.",
+      "Compare a versêÂ£o ampliada com a referêÂªncia."
     ],
-    "antes": "Ampliar uma foto borrada e assumir que a nova inscriÃ§Ã£o existia no objeto.",
-    "depois": "Usar a ampliaÃ§Ã£o para apresentaÃ§Ã£o e conferir inscriÃ§Ãµes, textura e contorno com a foto original. Marcar como reconstruÃ­do o que foi inventado.",
-    "ex1": "Joana percebe uma nova rachadura apÃ³s ampliar a foto. Ela volta Ã  referÃªncia antes de mostrar aquilo como detalhe da peÃ§a.",
-    "ex2": "Mauro escolhe as dimensÃµes necessÃ¡rias para o catÃ¡logo. Ele evita gerar arquivos enormes sem necessidade de uso.",
-    "confira": "Para documentos ou evidÃªncias, nÃ£o aceite detalhes reconstruÃ­dos como informaÃ§Ã£o recuperada. Para criaÃ§Ã£o visual, decida se a mudanÃ§a Ã© aceitÃ¡vel.",
+    "antes": "Ampliar uma foto borrada e assumir que a nova inscriêÂ§êÂ£o existia no objeto.",
+    "depois": "Usar a ampliaêÂ§êÂ£o para apresentaêÂ§êÂ£o e conferir inscriêÂ§êÂµes, textura e contorno com a foto original. Marcar como reconstruêÂ­do o que foi inventado.",
+    "ex1": "Joana percebe uma nova rachadura apêÂ³s ampliar a foto. Ela volta êÂ  referêÂªncia antes de mostrar aquilo como detalhe da peêÂ§a.",
+    "ex2": "Mauro escolhe as dimensêÂµes necessêÂ¡rias para o catêÂ¡logo. Ele evita gerar arquivos enormes sem necessidade de uso.",
+    "confira": "Para documentos ou evidêÂªncias, nêÂ£o aceite detalhes reconstruêÂ­dos como informaêÂ§êÂ£o recuperada. Para criaêÂ§êÂ£o visual, decida se a mudanêÂ§a êÂ© aceitêÂ¡vel.",
     "campos": [
-      "Tamanho â†’ dimensÃµes necessÃ¡rias ao destino",
-      "AparÃªncia â†’ pode ganhar nitidez",
-      "Fidelidade â†’ precisa de referÃªncia e conferÃªncia"
+      "Tamanho ê¢â â dimensêÂµes necessêÂ¡rias ao destino",
+      "AparêÂªncia ê¢â â pode ganhar nitidez",
+      "Fidelidade ê¢â â precisa de referêÂªncia e conferêÂªncia"
     ],
-    "tarefa": "Defina um critÃ©rio para ampliar",
+    "tarefa": "Defina um critêÂ©rio para ampliar",
     "passos": [
-      "Escolha uma imagem e anote seu destino. Na galeria, procure o sÃ­mbolo i ou as opÃ§Ãµes InformaÃ§Ãµes e Detalhes. Veja largura e altura.",
-      "Escreva dois detalhes que nÃ£o podem ser inventados, como uma inscriÃ§Ã£o e a textura do produto.",
-      "Registre como vocÃª compararÃ¡ a ampliaÃ§Ã£o com o original. Sem ferramenta de ampliaÃ§Ã£o, faÃ§a somente esse plano."
+      "Escolha uma imagem e anote seu destino. Na galeria, procure o sêÂ­mbolo i ou as opêÂ§êÂµes InformaêÂ§êÂµes e Detalhes. Veja largura e altura.",
+      "Escreva dois detalhes que nêÂ£o podem ser inventados, como uma inscriêÂ§êÂ£o e a textura do produto.",
+      "Registre como vocêÂª compararêÂ¡ a ampliaêÂ§êÂ£o com o original. Sem ferramenta de ampliaêÂ§êÂ£o, faêÂ§a somente esse plano."
     ],
-    "pronto": "o plano separa tamanho desejado e fidelidade necessÃ¡ria",
-    "molde": "Destino: <uso>.\nDimensÃµes atuais: <valor observado ou desconhecido>.\nDimensÃµes necessÃ¡rias: <exigÃªncia conhecida ou a confirmar>.\nNÃ£o inventar: <detalhes>.\nReferÃªncia para conferir: <arquivo>.",
-    "calma": "NÃ£o conhece a dimensÃ£o ideal? Procure primeiro a exigÃªncia do lugar onde a imagem serÃ¡ usada. NÃ£o escolha pelo maior nÃºmero.",
-    "q": "A ampliaÃ§Ã£o criou uma inscriÃ§Ã£o antes ilegÃ­vel. Como tratÃ¡-la?",
+    "pronto": "o plano separa tamanho desejado e fidelidade necessêÂ¡ria",
+    "molde": "Destino: <uso>.\nDimensêÂµes atuais: <valor observado ou desconhecido>.\nDimensêÂµes necessêÂ¡rias: <exigêÂªncia conhecida ou a confirmar>.\nNêÂ£o inventar: <detalhes>.\nReferêÂªncia para conferir: <arquivo>.",
+    "calma": "NêÂ£o conhece a dimensêÂ£o ideal? Procure primeiro a exigêÂªncia do lugar onde a imagem serêÂ¡ usada. NêÂ£o escolha pelo maior nêÂºmero.",
+    "q": "A ampliaêÂ§êÂ£o criou uma inscriêÂ§êÂ£o antes ilegêÂ­vel. Como tratêÂ¡-la?",
     "opcoes": [
       "Como prova do texto original",
-      "Como garantia de recuperaÃ§Ã£o",
+      "Como garantia de recuperaêÂ§êÂ£o",
       "Como detalhe a verificar"
     ],
     "correta": 2,
     "cartoes": [
       [
-        "Mais pontos na imagem garantem informaÃ§Ã£o original recuperada?",
-        "NÃ£o. Parte do detalhe pode ser estimada ou criada."
+        "Mais pontos na imagem garantem informaêÂ§êÂ£o original recuperada?",
+        "NêÂ£o. Parte do detalhe pode ser estimada ou criada."
       ],
       [
         "O que define um tamanho de entrega adequado?",
-        "O destino e suas exigÃªncias, nÃ£o apenas o maior tamanho disponÃ­vel."
+        "O destino e suas exigêÂªncias, nêÂ£o apenas o maior tamanho disponêÂ­vel."
       ],
       [
-        "Como avaliar uma textura nova apÃ³s ampliar?",
-        "Comparando com uma referÃªncia confiÃ¡vel e decidindo se a alteraÃ§Ã£o Ã© aceitÃ¡vel para o uso."
+        "Como avaliar uma textura nova apêÂ³s ampliar?",
+        "Comparando com uma referêÂªncia confiêÂ¡vel e decidindo se a alteraêÂ§êÂ£o êÂ© aceitêÂ¡vel para o uso."
       ]
     ],
-    "observacao": "A lupa ajuda a comparar a textura da referÃªncia. Uma ampliaÃ§Ã£o pode criar detalhes que nÃ£o existiam na imagem original."
+    "observacao": "A lupa ajuda a comparar a textura da referêÂªncia. Uma ampliaêÂ§êÂ£o pode criar detalhes que nêÂ£o existiam na imagem original."
   },
   {
-    "titulo": "Corrija a forma e inspecione em trÃªs escalas",
+    "titulo": "Corrija a forma e inspecione em trêÂªs escalas",
     "entrega": "revisar estrutura, uso real e pequenos defeitos numa imagem",
-    "dor": "Ampliar um erro pode apenas deixÃ¡-lo mais nÃ­tido. Cada tamanho de visualizaÃ§Ã£o responde a uma pergunta diferente.",
+    "dor": "Ampliar um erro pode apenas deixêÂ¡-lo mais nêÂ­tido. Cada tamanho de visualizaêÂ§êÂ£o responde a uma pergunta diferente.",
     "resumo": [
       "Corrija contorno e quantidade de partes primeiro.",
       "Veja a imagem em miniatura e no tamanho de uso.",
       "Amplie para procurar emendas e artefatos."
     ],
-    "antes": "Ampliar uma caneca com duas alÃ§as e esperar que a estrutura se corrija.",
-    "depois": "Corrigir a alÃ§a extra antes. Depois conferir hierarquia na miniatura, leitura no tamanho de uso e bordas na ampliaÃ§Ã£o.",
-    "ex1": "Joana reprova a alÃ§a extra antes de melhorar a definiÃ§Ã£o. O problema Ã© a forma, nÃ£o a quantidade de pontos.",
-    "ex2": "Mauro olha a peÃ§a no celular e depois amplia. A primeira visÃ£o mostra leitura; a segunda mostra uma emenda no fundo.",
-    "confira": "Uma peÃ§a pode passar no detalhe e falhar como miniatura. A aprovaÃ§Ã£o precisa considerar o tamanho em que o pÃºblico verÃ¡ a imagem.",
+    "antes": "Ampliar uma caneca com duas alêÂ§as e esperar que a estrutura se corrija.",
+    "depois": "Corrigir a alêÂ§a extra antes. Depois conferir hierarquia na miniatura, leitura no tamanho de uso e bordas na ampliaêÂ§êÂ£o.",
+    "ex1": "Joana reprova a alêÂ§a extra antes de melhorar a definiêÂ§êÂ£o. O problema êÂ© a forma, nêÂ£o a quantidade de pontos.",
+    "ex2": "Mauro olha a peêÂ§a no celular e depois amplia. A primeira visêÂ£o mostra leitura; a segunda mostra uma emenda no fundo.",
+    "confira": "Uma peêÂ§a pode passar no detalhe e falhar como miniatura. A aprovaêÂ§êÂ£o precisa considerar o tamanho em que o pêÂºblico verêÂ¡ a imagem.",
     "campos": [
-      "Miniatura â†’ assunto reconhecÃ­vel",
-      "Tamanho de uso â†’ texto e produto legÃ­veis",
-      "AmpliaÃ§Ã£o â†’ bordas, emendas e defeitos"
+      "Miniatura ê¢â â assunto reconhecêÂ­vel",
+      "Tamanho de uso ê¢â â texto e produto legêÂ­veis",
+      "AmpliaêÂ§êÂ£o ê¢â â bordas, emendas e defeitos"
     ],
-    "tarefa": "FaÃ§a trÃªs inspeÃ§Ãµes da mesma imagem",
+    "tarefa": "FaêÂ§a trêÂªs inspeêÂ§êÂµes da mesma imagem",
     "passos": [
-      "Abra uma imagem prÃ³pria na galeria. Observe primeiro a miniatura sem ampliar.",
-      "Abra no tamanho normal de uso e depois use o gesto de pinÃ§a para observar uma borda.",
-      "Anote uma conclusÃ£o por escala nas Notas. Priorize problemas de forma antes de pensar em aumentar a imagem."
+      "Abra uma imagem prêÂ³pria na galeria. Observe primeiro a miniatura sem ampliar.",
+      "Abra no tamanho normal de uso e depois use o gesto de pinêÂ§a para observar uma borda.",
+      "Anote uma conclusêÂ£o por escala nas Notas. Priorize problemas de forma antes de pensar em aumentar a imagem."
     ],
-    "pronto": "vocÃª registrou uma observaÃ§Ã£o em cada escala",
-    "molde": "Miniatura: <o que reconheÃ§o>.\nUso real: <o que consigo ler>.\nAmpliaÃ§Ã£o: <defeito ou borda conferida>.\nCorrigir primeiro: <problema estrutural, se houver>.",
-    "calma": "NÃ£o procure defeitos infinitamente. Escolha uma borda importante e uma Ã¡rea de textura para a inspeÃ§Ã£o ampliada.",
-    "q": "A miniatura nÃ£o permite reconhecer o produto. O que rever primeiro?",
+    "pronto": "vocêÂª registrou uma observaêÂ§êÂ£o em cada escala",
+    "molde": "Miniatura: <o que reconheêÂ§o>.\nUso real: <o que consigo ler>.\nAmpliaêÂ§êÂ£o: <defeito ou borda conferida>.\nCorrigir primeiro: <problema estrutural, se houver>.",
+    "calma": "NêÂ£o procure defeitos infinitamente. Escolha uma borda importante e uma êÂ¡rea de textura para a inspeêÂ§êÂ£o ampliada.",
+    "q": "A miniatura nêÂ£o permite reconhecer o produto. O que rever primeiro?",
     "opcoes": [
-      "ComposiÃ§Ã£o e escala do assunto",
-      "SÃ³ os pequenos pontos do fundo",
-      "A extensÃ£o do nome do arquivo"
+      "ComposiêÂ§êÂ£o e escala do assunto",
+      "SêÂ³ os pequenos pontos do fundo",
+      "A extensêÂ£o do nome do arquivo"
     ],
     "correta": 0,
     "cartoes": [
       [
         "Qual problema deve ser resolvido antes de ampliar uma caneca?",
-        "Contorno, proporÃ§Ã£o e quantidade correta de partes."
+        "Contorno, proporêÂ§êÂ£o e quantidade correta de partes."
       ],
       [
         "Que pergunta a miniatura responde melhor?",
-        "Se o assunto principal Ã© reconhecÃ­vel e tem prioridade visual."
+        "Se o assunto principal êÂ© reconhecêÂ­vel e tem prioridade visual."
       ],
       [
-        "Por que observar a imagem no tamanho de publicaÃ§Ã£o?",
-        "Porque esse Ã© o tamanho em que legibilidade e detalhes precisam funcionar para o pÃºblico."
+        "Por que observar a imagem no tamanho de publicaêÂ§êÂ£o?",
+        "Porque esse êÂ© o tamanho em que legibilidade e detalhes precisam funcionar para o pêÂºblico."
       ]
     ],
-    "observacao": "Miniatura, imagem normal e detalhe ampliado respondem a perguntas diferentes sobre a mesma peÃ§a."
+    "observacao": "Miniatura, imagem normal e detalhe ampliado respondem a perguntas diferentes sobre a mesma peêÂ§a."
   },
   {
-    "titulo": "Exporte uma cÃ³pia e aprove pelo uso",
+    "titulo": "Exporte uma cêÂ³pia e aprove pelo uso",
     "entrega": "preparar uma entrega com formato e qualidade conferidos",
-    "dor": "Um arquivo bonito no editor pode sair pesado ou perder leitura depois de salvo. A revisÃ£o precisa incluir a cÃ³pia final.",
+    "dor": "Um arquivo bonito no editor pode sair pesado ou perder leitura depois de salvo. A revisêÂ£o precisa incluir a cêÂ³pia final.",
     "resumo": [
-      "Guarde o original e exporte uma cÃ³pia.",
+      "Guarde o original e exporte uma cêÂ³pia.",
       "Reduza o peso sem destruir o que importa.",
       "Abra o arquivo final para conferir."
     ],
-    "antes": "Enviar a primeira exportaÃ§Ã£o sem abrir o arquivo.",
-    "depois": "Salvar uma cÃ³pia para o destino. Abrir novamente, conferir dimensÃµes, texto e bordas. Manter o original separado.",
-    "ex1": "Joana guarda a imagem de trabalho e cria uma cÃ³pia para a loja. Assim pode refazer a entrega sem perder a base.",
-    "ex2": "Mauro vÃª manchas apÃ³s uma compressÃ£o forte. Ele compara o arquivo final com a versÃ£o anterior antes de publicar.",
-    "confira": "Aprovar significa atender Ã  encomenda. Confira formato, produto, luz e leitura no arquivo realmente entregue.",
+    "antes": "Enviar a primeira exportaêÂ§êÂ£o sem abrir o arquivo.",
+    "depois": "Salvar uma cêÂ³pia para o destino. Abrir novamente, conferir dimensêÂµes, texto e bordas. Manter o original separado.",
+    "ex1": "Joana guarda a imagem de trabalho e cria uma cêÂ³pia para a loja. Assim pode refazer a entrega sem perder a base.",
+    "ex2": "Mauro vêÂª manchas apêÂ³s uma compressêÂ£o forte. Ele compara o arquivo final com a versêÂ£o anterior antes de publicar.",
+    "confira": "Aprovar significa atender êÂ  encomenda. Confira formato, produto, luz e leitura no arquivo realmente entregue.",
     "campos": [
-      "Original â†’ preservado para editar",
-      "CÃ³pia final â†’ adequada ao destino",
-      "ConferÃªncia â†’ abrir, observar e sÃ³ entÃ£o entregar"
+      "Original ê¢â â preservado para editar",
+      "CêÂ³pia final ê¢â â adequada ao destino",
+      "ConferêÂªncia ê¢â â abrir, observar e sêÂ³ entêÂ£o entregar"
     ],
-    "tarefa": "Confira uma cÃ³pia de entrega",
+    "tarefa": "Confira uma cêÂ³pia de entrega",
     "passos": [
-      "Abra uma foto prÃ³pria na galeria. Use Editar e depois Salvar cÃ³pia, se disponÃ­vel. Se sÃ³ houver Salvar, duplique a foto antes para proteger a original.",
-      "Abra a cÃ³pia. Procure i, InformaÃ§Ãµes ou Detalhes para ver dimensÃµes e formato. Se nÃ£o souber a exigÃªncia do destino, marque como a confirmar.",
-      "Observe produto, texto e bordas no tamanho de uso. Registre aprovada ou revisar com uma razÃ£o concreta."
+      "Abra uma foto prêÂ³pria na galeria. Use Editar e depois Salvar cêÂ³pia, se disponêÂ­vel. Se sêÂ³ houver Salvar, duplique a foto antes para proteger a original.",
+      "Abra a cêÂ³pia. Procure i, InformaêÂ§êÂµes ou Detalhes para ver dimensêÂµes e formato. Se nêÂ£o souber a exigêÂªncia do destino, marque como a confirmar.",
+      "Observe produto, texto e bordas no tamanho de uso. Registre aprovada ou revisar com uma razêÂ£o concreta."
     ],
-    "pronto": "a cÃ³pia final foi aberta e avaliada pelo uso previsto",
-    "molde": "Arquivo final: <nome>.\nDestino: <uso>.\nFormato e dimensÃµes: <valores observados>.\nProduto e texto: <conferÃªncia>.\nDecisÃ£o: <aprovado ou revisar>.\nMotivo: <evidÃªncia>.",
-    "calma": "Se o aplicativo sÃ³ oferece uma opÃ§Ã£o de salvamento, guarde essa cÃ³pia e confira suas informaÃ§Ãµes antes de procurar outro editor.",
-    "q": "O arquivo ficou menor, mas o tÃ­tulo perdeu leitura. Qual decisÃ£o tomar?",
+    "pronto": "a cêÂ³pia final foi aberta e avaliada pelo uso previsto",
+    "molde": "Arquivo final: <nome>.\nDestino: <uso>.\nFormato e dimensêÂµes: <valores observados>.\nProduto e texto: <conferêÂªncia>.\nDecisêÂ£o: <aprovado ou revisar>.\nMotivo: <evidêÂªncia>.",
+    "calma": "Se o aplicativo sêÂ³ oferece uma opêÂ§êÂ£o de salvamento, guarde essa cêÂ³pia e confira suas informaêÂ§êÂµes antes de procurar outro editor.",
+    "q": "O arquivo ficou menor, mas o têÂ­tulo perdeu leitura. Qual decisêÂ£o tomar?",
     "opcoes": [
       "Publicar porque ficou leve",
-      "Revisar a exportaÃ§Ã£o",
+      "Revisar a exportaêÂ§êÂ£o",
       "Apagar o original de trabalho"
     ],
     "correta": 1,
     "cartoes": [
       [
         "Por que abrir o arquivo depois de exportar?",
-        "Porque a cÃ³pia pode apresentar mudanÃ§as de qualidade ou dimensÃµes."
+        "Porque a cêÂ³pia pode apresentar mudanêÂ§as de qualidade ou dimensêÂµes."
       ],
       [
-        "O menor arquivo Ã© sempre a melhor entrega?",
-        "NÃ£o. Ele precisa manter a qualidade necessÃ¡ria para o uso."
+        "O menor arquivo êÂ© sempre a melhor entrega?",
+        "NêÂ£o. Ele precisa manter a qualidade necessêÂ¡ria para o uso."
       ],
       [
-        "Qual versÃ£o permite corrigir uma entrega posteriormente?",
+        "Qual versêÂ£o permite corrigir uma entrega posteriormente?",
         "O original preservado, junto do registro e dos materiais usados."
       ]
     ],
-    "observacao": "A imagem Ã© conferida no celular, no tamanho de uso. A cÃ³pia original permanece separada para futuras ediÃ§Ãµes."
+    "observacao": "A imagem êÂ© conferida no celular, no tamanho de uso. A cêÂ³pia original permanece separada para futuras ediêÂ§êÂµes."
   },
   {
-    "titulo": "Defina trÃªs peÃ§as e o que muda entre elas",
-    "entrega": "planejar um projeto de trÃªs imagens com limites claros",
-    "dor": "Sem escopo, o projeto cresce a cada tentativa. TrÃªs peÃ§as com funÃ§Ãµes claras jÃ¡ permitem demonstrar um processo completo.",
+    "titulo": "Defina trêÂªs peêÂ§as e o que muda entre elas",
+    "entrega": "planejar um projeto de trêÂªs imagens com limites claros",
+    "dor": "Sem escopo, o projeto cresce a cada tentativa. TrêÂªs peêÂ§as com funêÂ§êÂµes claras jêÂ¡ permitem demonstrar um processo completo.",
     "resumo": [
-      "Declare quais arquivos serÃ£o entregues.",
+      "Declare quais arquivos serêÂ£o entregues.",
       "Mantenha o produto e a paleta.",
-      "Varie o enquadramento conforme a funÃ§Ã£o."
+      "Varie o enquadramento conforme a funêÂ§êÂ£o."
     ],
-    "antes": "Gerar atÃ© aparecer uma campanha completa, sem limite de peÃ§as.",
-    "depois": "Entregar trÃªs imagens: produto inteiro, detalhe e uso. Preservar caneca terracota e fundo coerente. Incluir uma revisÃ£o documentada.",
-    "ex1": "Joana escolhe trÃªs imagens para apresentar a peÃ§a. Ela define o fim do projeto antes de comeÃ§ar novas tentativas.",
-    "ex2": "Mauro monta uma matriz simples: produto e paleta ficam fixos; recorte e funÃ§Ã£o variam em cada peÃ§a.",
-    "confira": "Uma peÃ§a extra sÃ³ entra se resolver uma necessidade. NÃ£o aumente o projeto para esconder uma imagem que ainda precisa de correÃ§Ã£o.",
+    "antes": "Gerar atêÂ© aparecer uma campanha completa, sem limite de peêÂ§as.",
+    "depois": "Entregar trêÂªs imagens: produto inteiro, detalhe e uso. Preservar caneca terracota e fundo coerente. Incluir uma revisêÂ£o documentada.",
+    "ex1": "Joana escolhe trêÂªs imagens para apresentar a peêÂ§a. Ela define o fim do projeto antes de comeêÂ§ar novas tentativas.",
+    "ex2": "Mauro monta uma matriz simples: produto e paleta ficam fixos; recorte e funêÂ§êÂ£o variam em cada peêÂ§a.",
+    "confira": "Uma peêÂ§a extra sêÂ³ entra se resolver uma necessidade. NêÂ£o aumente o projeto para esconder uma imagem que ainda precisa de correêÂ§êÂ£o.",
     "campos": [
-      "PeÃ§a 1 â†’ produto inteiro, identificaÃ§Ã£o",
-      "PeÃ§a 2 â†’ detalhe, acabamento",
-      "PeÃ§a 3 â†’ uso, relaÃ§Ã£o com o cotidiano"
+      "PeêÂ§a 1 ê¢â â produto inteiro, identificaêÂ§êÂ£o",
+      "PeêÂ§a 2 ê¢â â detalhe, acabamento",
+      "PeêÂ§a 3 ê¢â â uso, relaêÂ§êÂ£o com o cotidiano"
     ],
     "tarefa": "Escreva o escopo do projeto final",
     "passos": [
-      "Use a ficha que escreveu na prÃ¡tica da aula 1. Se pulou, escolha agora um produto prÃ³prio ou a caneca Aurora. Anote produto, pÃºblico, uso, intenÃ§Ã£o e limites.",
-      "Crie trÃªs linhas nas Notas com funÃ§Ã£o, enquadramento e caracterÃ­sticas fixas.",
-      "Defina o limite de tentativas e os arquivos de entrega. Se vocÃª ainda nÃ£o pode gerar, deixe o plano pronto para execuÃ§Ã£o."
+      "Use a ficha que escreveu na prêÂ¡tica da aula 1. Se pulou, escolha agora um produto prêÂ³prio ou a caneca Aurora. Anote produto, pêÂºblico, uso, intenêÂ§êÂ£o e limites.",
+      "Crie trêÂªs linhas nas Notas com funêÂ§êÂ£o, enquadramento e caracterêÂ­sticas fixas.",
+      "Defina o limite de tentativas e os arquivos de entrega. Se vocêÂª ainda nêÂ£o pode gerar, deixe o plano pronto para execuêÂ§êÂ£o."
     ],
-    "pronto": "as trÃªs peÃ§as estÃ£o descritas e o limite do projeto estÃ¡ definido",
-    "molde": "Produto: <nome>.\nEntregas: trÃªs imagens e uma revisÃ£o documentada.\nPeÃ§a 1: <funÃ§Ã£o e quadro>.\nPeÃ§a 2: <funÃ§Ã£o e quadro>.\nPeÃ§a 3: <funÃ§Ã£o e quadro>.\nFixos: <identidade e paleta>.\nLimite de tentativas: <nÃºmero possÃ­vel>.",
-    "calma": "Se trÃªs peÃ§as parecerem muito, planeje todas e execute uma por sessÃ£o. O plano continua pequeno e verificÃ¡vel.",
-    "q": "Qual variaÃ§Ã£o preserva a unidade planejada?",
+    "pronto": "as trêÂªs peêÂ§as estêÂ£o descritas e o limite do projeto estêÂ¡ definido",
+    "molde": "Produto: <nome>.\nEntregas: trêÂªs imagens e uma revisêÂ£o documentada.\nPeêÂ§a 1: <funêÂ§êÂ£o e quadro>.\nPeêÂ§a 2: <funêÂ§êÂ£o e quadro>.\nPeêÂ§a 3: <funêÂ§êÂ£o e quadro>.\nFixos: <identidade e paleta>.\nLimite de tentativas: <nêÂºmero possêÂ­vel>.",
+    "calma": "Se trêÂªs peêÂ§as parecerem muito, planeje todas e execute uma por sessêÂ£o. O plano continua pequeno e verificêÂ¡vel.",
+    "q": "Qual variaêÂ§êÂ£o preserva a unidade planejada?",
     "opcoes": [
       "Trocar o produto em cada cena",
       "Mudar todas as cores sem motivo",
@@ -962,119 +962,119 @@
     "cartoes": [
       [
         "O que indica que o projeto tem um fim claro?",
-        "Entregas, critÃ©rios e limite de tentativas definidos antes da produÃ§Ã£o."
+        "Entregas, critêÂ©rios e limite de tentativas definidos antes da produêÂ§êÂ£o."
       ],
       [
-        "Como escolher uma variaÃ§Ã£o Ãºtil entre trÃªs peÃ§as?",
-        "Associando cada enquadramento a uma funÃ§Ã£o diferente."
+        "Como escolher uma variaêÂ§êÂ£o êÂºtil entre trêÂªs peêÂ§as?",
+        "Associando cada enquadramento a uma funêÂ§êÂ£o diferente."
       ],
       [
-        "Uma quarta peÃ§a resolve a reprovaÃ§Ã£o da terceira?",
-        "NÃ£o. Primeiro corrija a peÃ§a necessÃ¡ria ou reveja o escopo com uma justificativa."
+        "Uma quarta peêÂ§a resolve a reprovaêÂ§êÂ£o da terceira?",
+        "NêÂ£o. Primeiro corrija a peêÂ§a necessêÂ¡ria ou reveja o escopo com uma justificativa."
       ]
     ],
-    "observacao": "TrÃªs peÃ§as com funÃ§Ãµes diferentes: produto inteiro, detalhe e uso. As caracterÃ­sticas principais devem permanecer."
+    "observacao": "TrêÂªs peêÂ§as com funêÂ§êÂµes diferentes: produto inteiro, detalhe e uso. As caracterêÂ­sticas principais devem permanecer."
   },
   {
-    "titulo": "Escolha com critÃ©rios e mostre uma revisÃ£o",
-    "entrega": "justificar a seleÃ§Ã£o de uma imagem e sua melhoria",
-    "dor": "Dizer que uma peÃ§a ficou melhor nÃ£o mostra o que vocÃª aprendeu. Uma escolha explicada torna o processo mais confiÃ¡vel.",
+    "titulo": "Escolha com critêÂ©rios e mostre uma revisêÂ£o",
+    "entrega": "justificar a seleêÂ§êÂ£o de uma imagem e sua melhoria",
+    "dor": "Dizer que uma peêÂ§a ficou melhor nêÂ£o mostra o que vocêÂª aprendeu. Uma escolha explicada torna o processo mais confiêÂ¡vel.",
     "resumo": [
-      "Use os mesmos critÃ©rios em todas as peÃ§as.",
-      "DÃª uma evidÃªncia para cada avaliaÃ§Ã£o.",
-      "Mostre uma mudanÃ§a que resolveu um problema."
+      "Use os mesmos critêÂ©rios em todas as peêÂ§as.",
+      "DêÂª uma evidêÂªncia para cada avaliaêÂ§êÂ£o.",
+      "Mostre uma mudanêÂ§a que resolveu um problema."
     ],
-    "antes": "Escolher a imagem preferida sem explicar por quÃª.",
-    "depois": "Avaliar forma, luz, composiÃ§Ã£o e coerÃªncia. Registrar: alÃ§a inteira, sombra compatÃ­vel e Ã¡rea livre para tÃ­tulo. Documentar a correÃ§Ã£o do recorte.",
-    "ex1": "Joana dÃ¡ uma nota baixa para a forma quando aparece uma alÃ§a extra. Ela escreve o motivo junto da avaliaÃ§Ã£o.",
-    "ex2": "Mauro mostra uma correÃ§Ã£o de enquadramento com duas versÃµes do mesmo tamanho. A comparaÃ§Ã£o revela o problema resolvido.",
-    "confira": "A nota Ã© um resumo da evidÃªncia. Uma pontuaÃ§Ã£o alta sem observaÃ§Ã£o concreta nÃ£o explica a aprovaÃ§Ã£o.",
+    "antes": "Escolher a imagem preferida sem explicar por quêÂª.",
+    "depois": "Avaliar forma, luz, composiêÂ§êÂ£o e coerêÂªncia. Registrar: alêÂ§a inteira, sombra compatêÂ­vel e êÂ¡rea livre para têÂ­tulo. Documentar a correêÂ§êÂ£o do recorte.",
+    "ex1": "Joana dêÂ¡ uma nota baixa para a forma quando aparece uma alêÂ§a extra. Ela escreve o motivo junto da avaliaêÂ§êÂ£o.",
+    "ex2": "Mauro mostra uma correêÂ§êÂ£o de enquadramento com duas versêÂµes do mesmo tamanho. A comparaêÂ§êÂ£o revela o problema resolvido.",
+    "confira": "A nota êÂ© um resumo da evidêÂªncia. Uma pontuaêÂ§êÂ£o alta sem observaêÂ§êÂ£o concreta nêÂ£o explica a aprovaêÂ§êÂ£o.",
     "campos": [
-      "Forma â†’ uma alÃ§a e borda inteira",
-      "ComposiÃ§Ã£o â†’ assunto legÃ­vel e espaÃ§o previsto",
-      "RevisÃ£o â†’ recorte corrigido sem trocar o produto"
+      "Forma ê¢â â uma alêÂ§a e borda inteira",
+      "ComposiêÂ§êÂ£o ê¢â â assunto legêÂ­vel e espaêÂ§o previsto",
+      "RevisêÂ£o ê¢â â recorte corrigido sem trocar o produto"
     ],
-    "tarefa": "FaÃ§a e documente uma correÃ§Ã£o de enquadramento",
+    "tarefa": "FaêÂ§a e documente uma correêÂ§êÂ£o de enquadramento",
     "passos": [
-      "Escolha uma foto prÃ³pria com Ã¡rea sobrando. Abra na galeria, duplique ou escolha Salvar cÃ³pia antes de editar. Guarde o original.",
-      "Em Editar, procure Cortar ou Recortar. Reduza apenas o espaÃ§o que distrai, sem cortar partes necessÃ¡rias do objeto. Salve uma nova cÃ³pia.",
-      "Compare original e cÃ³pia na galeria. DÃª notas de zero a dois para forma, luz, composiÃ§Ã£o e coerÃªncia. Registre a mudanÃ§a e uma evidÃªncia. Se piorou, mantenha o original."
+      "Escolha uma foto prêÂ³pria com êÂ¡rea sobrando. Abra na galeria, duplique ou escolha Salvar cêÂ³pia antes de editar. Guarde o original.",
+      "Em Editar, procure Cortar ou Recortar. Reduza apenas o espaêÂ§o que distrai, sem cortar partes necessêÂ¡rias do objeto. Salve uma nova cêÂ³pia.",
+      "Compare original e cêÂ³pia na galeria. DêÂª notas de zero a dois para forma, luz, composiêÂ§êÂ£o e coerêÂªncia. Registre a mudanêÂ§a e uma evidêÂªncia. Se piorou, mantenha o original."
     ],
-    "pronto": "uma ediÃ§Ã£o real foi comparada ao original e tem uma decisÃ£o justificada",
-    "molde": "Forma: <0, 1 ou 2> porque <evidÃªncia>.\nLuz: <nota> porque <evidÃªncia>.\nComposiÃ§Ã£o: <nota> porque <evidÃªncia>.\nCoerÃªncia: <nota> porque <evidÃªncia>.\nRevisÃ£o realizada: <mudanÃ§a ou tentativa desfeita>.\nConferÃªncia: <o que melhorou ou piorou>.",
-    "calma": "NÃ£o encontrou recortar? Procure em Editar na galeria. Se a opÃ§Ã£o nÃ£o existir, deixe a prÃ¡tica pendente atÃ© usar um editor disponÃ­vel. NÃ£o registre uma ediÃ§Ã£o que nÃ£o fez.",
-    "q": "Qual justificativa sustenta uma aprovaÃ§Ã£o?",
+    "pronto": "uma ediêÂ§êÂ£o real foi comparada ao original e tem uma decisêÂ£o justificada",
+    "molde": "Forma: <0, 1 ou 2> porque <evidêÂªncia>.\nLuz: <nota> porque <evidêÂªncia>.\nComposiêÂ§êÂ£o: <nota> porque <evidêÂªncia>.\nCoerêÂªncia: <nota> porque <evidêÂªncia>.\nRevisêÂ£o realizada: <mudanêÂ§a ou tentativa desfeita>.\nConferêÂªncia: <o que melhorou ou piorou>.",
+    "calma": "NêÂ£o encontrou recortar? Procure em Editar na galeria. Se a opêÂ§êÂ£o nêÂ£o existir, deixe a prêÂ¡tica pendente atêÂ© usar um editor disponêÂ­vel. NêÂ£o registre uma ediêÂ§êÂ£o que nêÂ£o fez.",
+    "q": "Qual justificativa sustenta uma aprovaêÂ§êÂ£o?",
     "opcoes": [
-      "A alÃ§a estÃ¡ inteira no quadro",
+      "A alêÂ§a estêÂ¡ inteira no quadro",
       "Parece muito mais profissional",
-      "Ã‰ a imagem de que mais gostei"
+      "êâ° a imagem de que mais gostei"
     ],
     "correta": 0,
     "cartoes": [
       [
-        "O que deve acompanhar cada nota da avaliaÃ§Ã£o?",
-        "Uma evidÃªncia observÃ¡vel ligada ao critÃ©rio."
+        "O que deve acompanhar cada nota da avaliaêÂ§êÂ£o?",
+        "Uma evidêÂªncia observêÂ¡vel ligada ao critêÂ©rio."
       ],
       [
-        "Como demonstrar uma revisÃ£o sem prometer uma melhoria vaga?",
-        "Nomeando o defeito, a mudanÃ§a feita e o resultado que foi conferido."
+        "Como demonstrar uma revisêÂ£o sem prometer uma melhoria vaga?",
+        "Nomeando o defeito, a mudanêÂ§a feita e o resultado que foi conferido."
       ],
       [
-        "Uma mÃ©dia alta compensa um defeito que inviabiliza o uso?",
-        "NÃ£o. Um problema essencial, como o produto errado, precisa ser corrigido."
+        "Uma mêÂ©dia alta compensa um defeito que inviabiliza o uso?",
+        "NêÂ£o. Um problema essencial, como o produto errado, precisa ser corrigido."
       ]
     ],
-    "observacao": "As duas versÃµes mostram o problema de recorte e a revisÃ£o. Julgue tambÃ©m se o produto mudou alÃ©m do que foi pedido."
+    "observacao": "As duas versêÂµes mostram o problema de recorte e a revisêÂ£o. Julgue tambêÂ©m se o produto mudou alêÂ©m do que foi pedido."
   },
   {
-    "titulo": "Entregue o conjunto e reconheÃ§a sua autonomia",
-    "entrega": "organizar trÃªs peÃ§as e explicar as decisÃµes do projeto",
-    "dor": "O projeto nÃ£o termina quando a imagem fica bonita. Quem recebe precisa entender quais arquivos usar e o que foi feito.",
+    "titulo": "Entregue o conjunto e reconheêÂ§a sua autonomia",
+    "entrega": "organizar trêÂªs peêÂ§as e explicar as decisêÂµes do projeto",
+    "dor": "O projeto nêÂ£o termina quando a imagem fica bonita. Quem recebe precisa entender quais arquivos usar e o que foi feito.",
     "resumo": [
       "Separe finais e materiais de trabalho.",
-      "Inclua uma nota com uso e limitaÃ§Ãµes.",
+      "Inclua uma nota com uso e limitaêÂ§êÂµes.",
       "Mostre o que consegue decidir sem copiar a aula."
     ],
     "antes": "Entregar uma pasta com tentativas misturadas e nomes repetidos.",
-    "depois": "Separar trÃªs finais, referÃªncias autorizadas e registro das decisÃµes. Explicar o uso de cada peÃ§a e a revisÃ£o realizada.",
-    "ex1": "Joana prepara uma pasta com as trÃªs imagens finais. Ela mantÃ©m as tentativas em outra pasta para nÃ£o confundir quem recebe.",
-    "ex2": "Mauro lÃª a nota de entrega e sabe qual imagem vai para catÃ¡logo e qual mostra o detalhe. Ele tambÃ©m sabe o que ainda exige revisÃ£o.",
-    "confira": "Concluir a leitura nÃ£o comprova domÃ­nio. A evidÃªncia Ã© conseguir justificar uma escolha, corrigir um defeito e entregar arquivos utilizÃ¡veis.",
+    "depois": "Separar trêÂªs finais, referêÂªncias autorizadas e registro das decisêÂµes. Explicar o uso de cada peêÂ§a e a revisêÂ£o realizada.",
+    "ex1": "Joana prepara uma pasta com as trêÂªs imagens finais. Ela mantêÂ©m as tentativas em outra pasta para nêÂ£o confundir quem recebe.",
+    "ex2": "Mauro lêÂª a nota de entrega e sabe qual imagem vai para catêÂ¡logo e qual mostra o detalhe. Ele tambêÂ©m sabe o que ainda exige revisêÂ£o.",
+    "confira": "Concluir a leitura nêÂ£o comprova domêÂ­nio. A evidêÂªncia êÂ© conseguir justificar uma escolha, corrigir um defeito e entregar arquivos utilizêÂ¡veis.",
     "campos": [
-      "Finais â†’ trÃªs imagens com nomes claros",
-      "Registro â†’ pedido, referÃªncia e revisÃ£o",
-      "Nota â†’ uso de cada peÃ§a e pendÃªncias reais"
+      "Finais ê¢â â trêÂªs imagens com nomes claros",
+      "Registro ê¢â â pedido, referêÂªncia e revisêÂ£o",
+      "Nota ê¢â â uso de cada peêÂ§a e pendêÂªncias reais"
     ],
     "tarefa": "Monte o pacote do seu projeto",
     "passos": [
-      "Abra Arquivos no celular e procure Nova pasta. No computador, use o botÃ£o Nova pasta. Crie finais, referencias e registro dentro da pasta do projeto.",
-      "Separe finais, referÃªncias e registro. Se o projeto ainda Ã© sÃ³ um plano, nomeie a pasta como projeto a executar.",
-      "Escreva uma nota com a funÃ§Ã£o de cada peÃ§a, a revisÃ£o realizada e o que falta. Explique uma decisÃ£o sem consultar a aula."
+      "Abra Arquivos no celular e procure Nova pasta. No computador, use o botêÂ£o Nova pasta. Crie finais, referencias e registro dentro da pasta do projeto.",
+      "Separe finais, referêÂªncias e registro. Se o projeto ainda êÂ© sêÂ³ um plano, nomeie a pasta como projeto a executar.",
+      "Escreva uma nota com a funêÂ§êÂ£o de cada peêÂ§a, a revisêÂ£o realizada e o que falta. Explique uma decisêÂ£o sem consultar a aula."
     ],
-    "pronto": "o pacote distingue entregas aprovadas, registros e pendÃªncias",
-    "molde": "PeÃ§a 1: <arquivo e uso>.\nPeÃ§a 2: <arquivo e uso>.\nPeÃ§a 3: <arquivo e uso>.\nDecisÃ£o visual: <escolha e motivo>.\nRevisÃ£o realizada: <problema e correÃ§Ã£o>.\nPendente: <o que ainda falta ou nenhum>.",
-    "calma": "Ainda nÃ£o gerou as trÃªs peÃ§as? Registre o plano como pendente e execute uma por sessÃ£o. NÃ£o marque uma produÃ§Ã£o inexistente como concluÃ­da.",
-    "q": "O projeto contÃ©m duas peÃ§as prontas e uma sÃ³ planejada. Como entregar?",
+    "pronto": "o pacote distingue entregas aprovadas, registros e pendêÂªncias",
+    "molde": "PeêÂ§a 1: <arquivo e uso>.\nPeêÂ§a 2: <arquivo e uso>.\nPeêÂ§a 3: <arquivo e uso>.\nDecisêÂ£o visual: <escolha e motivo>.\nRevisêÂ£o realizada: <problema e correêÂ§êÂ£o>.\nPendente: <o que ainda falta ou nenhum>.",
+    "calma": "Ainda nêÂ£o gerou as trêÂªs peêÂ§as? Registre o plano como pendente e execute uma por sessêÂ£o. NêÂ£o marque uma produêÂ§êÂ£o inexistente como concluêÂ­da.",
+    "q": "O projeto contêÂ©m duas peêÂ§as prontas e uma sêÂ³ planejada. Como entregar?",
     "opcoes": [
-      "Chamar as trÃªs de concluÃ­das",
+      "Chamar as trêÂªs de concluêÂ­das",
       "Declarar a terceira pendente",
       "Misturar todas as tentativas"
     ],
     "correta": 1,
     "cartoes": [
       [
-        "Que organizaÃ§Ã£o evita que alguÃ©m publique uma tentativa reprovada?",
-        "Separar finais aprovados das versÃµes de trabalho e nomear os arquivos com clareza."
+        "Que organizaêÂ§êÂ£o evita que alguêÂ©m publique uma tentativa reprovada?",
+        "Separar finais aprovados das versêÂµes de trabalho e nomear os arquivos com clareza."
       ],
       [
-        "Qual evidÃªncia mostra autonomia depois do curso?",
-        "Conseguir justificar escolhas, reconhecer defeitos e planejar correÃ§Ãµes sem copiar instruÃ§Ãµes."
+        "Qual evidêÂªncia mostra autonomia depois do curso?",
+        "Conseguir justificar escolhas, reconhecer defeitos e planejar correêÂ§êÂµes sem copiar instruêÂ§êÂµes."
       ],
       [
-        "Como apresentar uma parte que ainda nÃ£o foi produzida?",
-        "Como plano ou pendÃªncia, descrevendo o que falta para concluir."
+        "Como apresentar uma parte que ainda nêÂ£o foi produzida?",
+        "Como plano ou pendêÂªncia, descrevendo o que falta para concluir."
       ]
     ],
-    "observacao": "As trÃªs peÃ§as finais ficam separadas das referÃªncias. A organizaÃ§Ã£o ajuda quem recebe a entender o conjunto."
+    "observacao": "As trêÂªs peêÂ§as finais ficam separadas das referêÂªncias. A organizaêÂ§êÂ£o ajuda quem recebe a entender o conjunto."
   }
 ]

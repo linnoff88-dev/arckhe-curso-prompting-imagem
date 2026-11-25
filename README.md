@@ -6,25 +6,25 @@
 </div>
 
 
-Curso aberto e gratuito, com 7 mÃ³dulos e 21 aulas de aproximadamente 15 minutos.
-Enquadramento, luz, composiÃ§Ã£o, referÃªncias, ediÃ§Ã£o e organizaÃ§Ã£o de imagens de produto.
+Curso aberto e gratuito, com 7 mêÂ³dulos e 21 aulas de aproximadamente 15 minutos.
+Enquadramento, luz, composiêÂ§êÂ£o, referêÂªncias, ediêÂ§êÂ£o e organizaêÂ§êÂ£o de imagens de produto.
 
-[PortuguÃªs](https://linnoff88-dev.github.io/ Â· [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
+[PortuguêÂªs](https://linnoff88-dev.github.io/ êÂ· [English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
 
 ## Estrutura
 
-- `landing.html`: apresentaÃ§Ã£o e mÃ³dulos. `index.html`: entrada pÃºblica.
+- `landing.html`: apresentaêÂ§êÂ£o e mêÂ³dulos. `index.html`: entrada pêÂºblica.
 - `aulas/`: aulas montadas a partir das fontes editoriais em `context/`.
-- `curso.html`: pÃ¡gina Ãºnica com progresso local, prÃ¡ticas e revisÃ£o espaÃ§ada.
-- `assets/`: motor oficial ARCKHÉ v6 e 21 ilustraÃ§Ãµes geradas com Codex image_gen.
-- `context/curriculo.md`: pÃºblico e objetivos; `context/leitor-*.md`: revisÃµes simuladas.
+- `curso.html`: pêÂ¡gina êÂºnica com progresso local, prêÂ¡ticas e revisêÂ£o espaêÂ§ada.
+- `assets/`: motor oficial ARCKHê v6 e 21 ilustraêÂ§êÂµes geradas com Codex image_gen.
+- `context/curriculo.md`: pêÂºblico e objetivos; `context/leitor-*.md`: revisêÂµes simuladas.
 
-A referÃªncia visual Ã© OSWork v6.2: tema papel, leitura em uma coluna e aprendizagem discreta.
-A identificaÃ§Ã£o v6.2 indica o formato educacional; a versÃ£o deste conteÃºdo Ã© 1.1.0.
-As imagens sÃ£o ilustraÃ§Ãµes didÃ¡ticas, nÃ£o comparaÃ§Ãµes experimentais entre geradores.
-O conteÃºdo Ã© autoral; nÃ£o inclui vÃ­deos nem transcriÃ§Ãµes do acervo privado que originou o planejamento.
+A referêÂªncia visual êÂ© OSWork v6.2: tema papel, leitura em uma coluna e aprendizagem discreta.
+A identificaêÂ§êÂ£o v6.2 indica o formato educacional; a versêÂ£o deste conteêÂºdo êÂ© 1.1.0.
+As imagens sêÂ£o ilustraêÂ§êÂµes didêÂ¡ticas, nêÂ£o comparaêÂ§êÂµes experimentais entre geradores.
+O conteêÂºdo êÂ© autoral; nêÂ£o inclui vêÂ­deos nem transcriêÂ§êÂµes do acervo privado que originou o planejamento.
 
-## Montagem e validaÃ§Ã£o
+## Montagem e validaêÂ§êÂ£o
 
 Requer Python 3 e a skill `formato-curso-v6` instalada. `montar.py` usa o caminho local definido em `SKILL`.
 
@@ -34,28 +34,28 @@ node /caminho/formato-curso-v6/scripts/auditar-curso.cjs curso.html --json conte
 node /caminho/formato-curso-v6/scripts/testar-motor.cjs curso.html
 ```
 
-Os scripts de validaÃ§Ã£o precisam de Playwright instalado; `PLAYWRIGHT_PATH` pode apontar para o pacote.
-NÃ£o editar `curso.html` manualmente. Editar os JSON editoriais e montar novamente.
-`revisar_conteudo.py` registra as correÃ§Ãµes da primeira ediÃ§Ã£o; nÃ£o Ã© necessÃ¡rio rodÃ¡-lo para montar.
+Os scripts de validaêÂ§êÂ£o precisam de Playwright instalado; `PLAYWRIGHT_PATH` pode apontar para o pacote.
+NêÂ£o editar `curso.html` manualmente. Editar os JSON editoriais e montar novamente.
+`revisar_conteudo.py` registra as correêÂ§êÂµes da primeira ediêÂ§êÂ£o; nêÂ£o êÂ© necessêÂ¡rio rodêÂ¡-lo para montar.
 
-ValidaÃ§Ã£o desta ediÃ§Ã£o: 21/21 aulas com 10/10 na auditoria automÃ¡tica; 26/26 comportamentos do motor aprovados;
-leitura simulada de todas as aulas com nota â‰¥9. Isso nÃ£o equivale a um teste com alunos reais.
+ValidaêÂ§êÂ£o desta ediêÂ§êÂ£o: 21/21 aulas com 10/10 na auditoria automêÂ¡tica; 26/26 comportamentos do motor aprovados;
+leitura simulada de todas as aulas com nota ê¢â°Â¥9. Isso nêÂ£o equivale a um teste com alunos reais.
 Detalhes em `context/validacao.md`.
 
-## Mais no ARCKHÉ AI
+## Mais no ARCKHê AI
 
-- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
-- [Guia para aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [CatÃ¡logo de cursos](https://www.ARCKHÉ AI/cursos/)
+- [Ficha deste curso](https://www.ARCKHê AI/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
+- [Guia para aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [CatêÂ¡logo de cursos](https://www.ARCKHê AI/cursos/)
 
-## EdiÃ§Ãµes EN/ES
+## EdiêÂ§êÂµes EN/ES
 
-Os catÃ¡logos atuais em `i18n/` foram traduzidos com GPT-6 Luna pela assinatura Codex, sem API externa. Novas traduÃ§Ãµes e retraduÃ§Ãµes passam pelo tradutor central do ARCKHÉ (`ARCKHÉ-traduz`, variÃ¡veis `ARCKHÉ_TRADUCAO_*`, hoje Sonnet 5.5 pela assinatura).
-As 21 aulas, cartÃµes, prÃ¡ticas, glossÃ¡rio e controles estÃ£o em cada idioma; imagens sÃ£o compartilhadas.
-Progresso e anotaÃ§Ãµes ficam separados por idioma. ExportaÃ§Ãµes identificam a ediÃ§Ã£o; uma ediÃ§Ã£o rejeita o progresso da outra.
-RevisÃµes em `context/revisao-i18n-*.md` sÃ£o simuladas, nÃ£o testes com alunos reais.
+Os catêÂ¡logos atuais em `i18n/` foram traduzidos com GPT-6 Luna pela assinatura Codex, sem API externa. Novas traduêÂ§êÂµes e retraduêÂ§êÂµes passam pelo tradutor central do ARCKHê (`ARCKHê-traduz`, variêÂ¡veis `ARCKHê_TRADUCAO_*`, hoje Sonnet 5.5 pela assinatura).
+As 21 aulas, cartêÂµes, prêÂ¡ticas, glossêÂ¡rio e controles estêÂ£o em cada idioma; imagens sêÂ£o compartilhadas.
+Progresso e anotaêÂ§êÂµes ficam separados por idioma. ExportaêÂ§êÂµes identificam a ediêÂ§êÂ£o; uma ediêÂ§êÂ£o rejeita o progresso da outra.
+RevisêÂµes em `context/revisao-i18n-*.md` sêÂ£o simuladas, nêÂ£o testes com alunos reais.
 
-ApÃ³s montar o portuguÃªs, reaplique as traduÃ§Ãµes salvas (Python com BeautifulSoup):
+ApêÂ³s montar o portuguêÂªs, reaplique as traduêÂ§êÂµes salvas (Python com BeautifulSoup):
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -63,15 +63,15 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/prompting-i18n-checks
 ```
 
-A montagem nÃ£o chama modelos nem redes. CatÃ¡logos traduzidos estÃ£o em `i18n/`; mudanÃ§as no texto portuguÃªs exigem atualizar o catÃ¡logo e revisar as novas traduÃ§Ãµes. Os scripts de JS e navegador usam os pacotes locais Babel/Playwright indicados em seus arquivos. O motor original `assets/curso.js` Ã© preservado; `assets/curso-i18n.js` Ã© a versÃ£o gerada com proteÃ§Ã£o de importaÃ§Ã£o por idioma.
+A montagem nêÂ£o chama modelos nem redes. CatêÂ¡logos traduzidos estêÂ£o em `i18n/`; mudanêÂ§as no texto portuguêÂªs exigem atualizar o catêÂ¡logo e revisar as novas traduêÂ§êÂµes. Os scripts de JS e navegador usam os pacotes locais Babel/Playwright indicados em seus arquivos. O motor original `assets/curso.js` êÂ© preservado; `assets/curso-i18n.js` êÂ© a versêÂ£o gerada com proteêÂ§êÂ£o de importaêÂ§êÂ£o por idioma.
 
-<!-- ARCKHÉ-backlink:v1 -->
-## Mais no ARCKHÉ AI
+<!-- ARCKHê-backlink:v1 -->
+## Mais no ARCKHê AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+<!-- /ARCKHê-backlink:v1 -->
 
 ---
 
