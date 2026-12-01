@@ -4,7 +4,7 @@ Data: 2026-09-25. Rodada inicial, sem correções nas aulas. Aplicado TESTE-HUMA
 
 Personas alternadas: Joana, artesê de 38 anos, e Mauro, lojista de 56 anos. Ambos usam celular, WhatsApp e chat básico, nêo programam e dispõem de 15 minutos. Grupos: aulas 15–17; 18–19; 20–21.
 
-Evidências: texto integral de `aulas/aula-15.html` a `aula-21.html`; capturas de 390px em `/home/nmaldaner/projetos/output/curso-prompting-imagem/validacao/mobile/aula-N/`. Inspecionadas `01`, `03`, `04`, `05`, `06` em todas as aulas, além de `08` nas aulas 20 e 21. As capturas conferem com os textos lidos. Figuras dos steps sêo principalmente cartões textuais: as conclusões de cinco segundos abaixo consideram rótulos e primeiras linhas, sem fingir que um cartêo demonstra um resultado de ediçêo.
+Evidências: texto integral de `aulas/aula-15.html` a `aula-21.html`; capturas de 390px em `/home/nmaldaner/projetos/output/arckhe-curso-prompting-imagem/validacao/mobile/aula-N/`. Inspecionadas `01`, `03`, `04`, `05`, `06` em todas as aulas, além de `08` nas aulas 20 e 21. As capturas conferem com os textos lidos. Figuras dos steps sêo principalmente cartões textuais: as conclusões de cinco segundos abaixo consideram rótulos e primeiras linhas, sem fingir que um cartêo demonstra um resultado de ediçêo.
 
 ## Aula 15 — Joana — 8,7/10
 

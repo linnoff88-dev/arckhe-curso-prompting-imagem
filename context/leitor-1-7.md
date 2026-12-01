@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Joana, artesêÂ£, 38 anos; celular, WhatsApp e chat de IA; nêÂ£o programa; intervalo de 15 minutos. SimulaêÂ§êÂ£o de leitura, nêÂ£o teste com pessoa real.
 
-Procedimento: leitura de AGENTS.md e TESTE-HUMANO.md; HTML integral das sete aulas, em grupos 1ê¢â¬â3, 4ê¢â¬â5 e 6ê¢â¬â7; inspeêÂ§êÂ£o visual direta das capturas mobile 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/curso-prompting-imagem/validacao/mobile/aula-N/`. As capturas mostram steps, quiz e prêÂ¡tica; nêÂ£o comprovam funcionamento dos botêÂµes. NêÂ£o executei geraêÂ§êÂ£o, nêÂ£o alterei aulas nem publiquei. Verifiquei as referêÂªncias locais tambêÂ©m em curso.html e curso.json.
+Procedimento: leitura de AGENTS.md e TESTE-HUMANO.md; HTML integral das sete aulas, em grupos 1ê¢â¬â3, 4ê¢â¬â5 e 6ê¢â¬â7; inspeêÂ§êÂ£o visual direta das capturas mobile 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-prompting-imagem/validacao/mobile/aula-N/`. As capturas mostram steps, quiz e prêÂ¡tica; nêÂ£o comprovam funcionamento dos botêÂµes. NêÂ£o executei geraêÂ§êÂ£o, nêÂ£o alterei aulas nem publiquei. Verifiquei as referêÂªncias locais tambêÂ©m em curso.html e curso.json.
 
 ## Resultado de liberaêÂ§êÂ£o
 

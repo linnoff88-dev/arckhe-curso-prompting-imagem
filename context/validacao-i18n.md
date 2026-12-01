@@ -10,4 +10,4 @@
 - 1.523 unidades traduzidas por idioma; tags/atributos, números, URLs e placeholders preservados. Nenhuma unidade longa ficou idêntica ao PT.
 - Testes executados offline: requisições HTTP bloqueadas no navegador; fontes de fallback locais. Nenhuma API de modelo utilizada.
 
-Capturas locais: /home/nmaldaner/projetos/output/cursos-v62-traducao/curso-prompting-imagem/.
+Capturas locais: /home/nmaldaner/projetos/output/cursos-v62-traducao/arckhe-curso-prompting-imagem/.

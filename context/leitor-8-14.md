@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **Mauro, lojista de 56 anos**, usa WhatsApp e ocasionalmente chat de IA, nêo programa; dispõe de 15 minutos no celular. Esta é uma simulaçêo, nêo um teste com participante humano real.
 
-Li `AGENTS.md`, `TESTE-HUMANO.md` da skill v6 e os HTML completos. Revisêo em grupos de 2–3: 8–9, 10–12, 13–14. Inspecionei com `view_image` as capturas móveis `03.png`, `04.png`, `05.png`, `06.png` e `08.png` de cada aula (35 telas), em `/home/nmaldaner/projetos/output/curso-prompting-imagem/validacao/mobile/aula-N/`. Conferi materiais no inventário do projeto, `curso.html`, `curso.json` e aula 1. Nêo testei interações no navegador; nas comparações com abas, vi a aba inicial na captura e li ambos os textos no HTML.
+Li `AGENTS.md`, `TESTE-HUMANO.md` da skill v6 e os HTML completos. Revisêo em grupos de 2–3: 8–9, 10–12, 13–14. Inspecionei com `view_image` as capturas móveis `03.png`, `04.png`, `05.png`, `06.png` e `08.png` de cada aula (35 telas), em `/home/nmaldaner/projetos/output/arckhe-curso-prompting-imagem/validacao/mobile/aula-N/`. Conferi materiais no inventário do projeto, `curso.html`, `curso.json` e aula 1. Nêo testei interações no navegador; nas comparações com abas, vi a aba inicial na captura e li ambos os textos no HTML.
 
 ## Resultado por aula
 
