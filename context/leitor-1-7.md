@@ -88,7 +88,7 @@ Todas ficam abaixo de 9 nesta rodada. Isso nêÂ£o êÂ© uma reprovaêÂ
 
 | Step | Em 5 segundos: figura e rêÂ³tulo | Onde travei | O que pularia |
 |---|---|---|---|
-| 1 ê¢â¬â Luz | O cartêÂ£o manda trocar adjetivos por janela/sombra/reflexos. Sei escrever o pedido. | Para reconhecer ê¢â¬ÅtransiêÂ§êÂ£o gradualê¢â¬Â preciso enxergar uma sombra suave e uma dura; os cartêÂµes sêÂ³ as nomeiam. | DiscussêÂ£o de ê¢â¬ÅiluminaêÂ§êÂ£o cARCKHêtogrêÂ¡ficaê¢â¬Â, se nêÂ£o houver exemplo visual. |
+| 1 ê¢â¬â Luz | O cartêÂ£o manda trocar adjetivos por janela/sombra/reflexos. Sei escrever o pedido. | Para reconhecer ê¢â¬ÅtransiêÂ§êÂ£o gradualê¢â¬Â preciso enxergar uma sombra suave e uma dura; os cartêÂµes sêÂ³ as nomeiam. | DiscussêÂ£o de ê¢â¬ÅiluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡ficaê¢â¬Â, se nêÂ£o houver exemplo visual. |
 | 2 ê¢â¬â Textura | Ficha separa fonte, sombra e material. Acerto a distinêÂ§êÂ£o pelas palavras. | ê¢â¬ÅMauro aproxima a referêÂªncia da janelaê¢â¬Â: ele move a foto ou o objeto? Aproximar a fotografia nêÂ£o muda a luz retratada. | Essa aêÂ§êÂ£o ambêÂ­gua; nêÂ£o saberia reproduzi-la. |
 | 3 ê¢â¬â Confira a decisêÂ£o | Entendo ê¢â¬ÅplêÂ¡stico brilhanteê¢â¬Â como erro pretendido. | CerêÂ¢mica pode ser brilhante. O erro deve ser mudar o acabamento fosco escolhido, nêÂ£o ter brilho por si sêÂ³. | RepetiêÂ§êÂµes de ê¢â¬ÅcoerêÂªnciaê¢â¬Â sem indicar onde olhar. |
 
