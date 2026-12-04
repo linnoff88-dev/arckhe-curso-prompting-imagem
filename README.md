@@ -40,9 +40,9 @@ Detalhes em `context/validacao.md`.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
-- [Guia para aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/aprender-inteligencia-artificial/)
-- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Guia para aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
 
 ## Edições EN/ES
 
@@ -64,7 +64,7 @@ A montagem não chama modelos nem redes. Catálogos traduzidos estão em `i18n/`
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/cursos/283-prompting-de-imagem-v6-2-pense-como-diretor-de-fotografia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
 <!-- /arckhe-backlink:v1 -->
