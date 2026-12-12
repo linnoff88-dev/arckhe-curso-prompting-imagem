@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Joana, artesã, 38 anos; celular, WhatsApp e chat de IA; não programa; intervalo de 15 minutos. Simulação de leitura, não teste com pessoa real.
 
-Procedimento: leitura de AGENTS.md e TESTE-HUMANO.md; HTML integral das sete aulas, em grupos 1–3, 4–5 e 6–7; inspeção visual direta das capturas mobile 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/curso-prompting-imagem/validacao/mobile/aula-N/`. As capturas mostram steps, quiz e prática; não comprovam funcionamento dos botões. Não executei geração, não alterei aulas nem publiquei. Verifiquei as referências locais também em curso.html e curso.json.
+Procedimento: leitura de AGENTS.md e TESTE-HUMANO.md; HTML integral das sete aulas, em grupos 1–3, 4–5 e 6–7; inspeção visual direta das capturas mobile 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-prompting-imagem/validacao/mobile/aula-N/`. As capturas mostram steps, quiz e prática; não comprovam funcionamento dos botões. Não executei geração, não alterei aulas nem publiquei. Verifiquei as referências locais também em curso.html e curso.json.
 
 ## Resultado de liberação
 
