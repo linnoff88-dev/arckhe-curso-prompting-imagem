@@ -1,11 +1,11 @@
-[![arckhe-curso-prompting-imagem — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+[![arckhe-curso-prompting-imagem — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
 
 # Prompting de Imagem v6.2
 
 Curso aberto e gratuito, com 7 módulos e 21 aulas de aproximadamente 15 minutos.
 Enquadramento, luz, composição, referências, edição e organização de imagens de produto.
 
-[Português](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/) · [English](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/es/).
+[Português](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/) · [English](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/es/).
 
 ## Estrutura
 
@@ -40,9 +40,9 @@ Detalhes em `context/validacao.md`.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
-- [Guia para aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
-- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
+- [Guia para aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
+- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
 
 ## Edições EN/ES
 
@@ -64,7 +64,7 @@ A montagem não chama modelos nem redes. Catálogos traduzidos estão em `i18n/`
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/guia/)
 <!-- /arckhe-backlink:v1 -->
